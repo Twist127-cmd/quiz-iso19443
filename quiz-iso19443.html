@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mise sous tension – Quiz ISO 19443</title>
+<style>
+:root{--vert:#3dcd58;--vert-f:#00752a;--encre:#17302a;--gris:#566b64;--fond:#e9f0ec;--ligne:#c9d6cf;--orange:#e07a00;--orange-f:#a34f00}
+*{box-sizing:border-box;margin:0}
+body{font-family:"Segoe UI",Arial,sans-serif;background:var(--fond);color:var(--encre);min-height:100vh;display:flex;flex-direction:column}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--encre);outline-offset:3px}
+header{display:flex;align-items:center;gap:20px;padding:14px 28px;background:#fff;border-bottom:4px solid var(--vert)}
+header b{font-size:1.1rem;margin-right:auto}
+#score{font-weight:700;font-variant-numeric:tabular-nums}
+#son{background:none;border:1px solid var(--ligne);border-radius:6px;padding:6px 12px}
+main{flex:1;width:100%;max-width:1160px;margin:auto;padding:28px;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:44px;align-items:center}
+h1{font-size:clamp(2rem,4.5vw,3.3rem);line-height:1.08;letter-spacing:-.02em;margin-bottom:18px;text-wrap:balance}
+h2{font-size:clamp(1.25rem,2.3vw,1.7rem);line-height:1.3;margin:8px 0 22px;text-wrap:balance}
+p{line-height:1.55;max-width:60ch}
+.num{color:var(--vert-f);font-weight:700}
+.go{background:var(--vert-f);color:#fff;border:0;border-radius:8px;padding:14px 28px;font-weight:700;margin-top:24px;transition:transform .15s,background .15s}
+.go:hover{background:#005c21;transform:translateY(-2px)}
+.rep{display:flex;gap:14px;align-items:center;width:100%;text-align:left;background:#fff;border:2px solid var(--ligne);border-radius:10px;padding:14px 16px;margin-bottom:11px;line-height:1.4;animation:entre .4s both;transition:border-color .15s,transform .15s}
+.rep:not(:disabled):hover{border-color:var(--vert-f);transform:translateX(6px)}
+.rep:disabled{cursor:default}
+.rep kbd{flex:none;width:30px;height:30px;border-radius:6px;background:var(--fond);display:grid;place-items:center;font:700 .95rem "Segoe UI",Arial}
+.rep.ok{border-color:var(--vert-f);background:#e0f8e5}
+.rep.ok kbd{background:var(--vert-f);color:#fff}
+.rep.ko{border-color:var(--orange);background:#fff1df;animation:secoue .4s}
+.rep.ko kbd{background:var(--orange-f);color:#fff}
+.rep.off{opacity:.55}
+#retour{animation:entre .35s both}
+#retour strong{display:block;font-size:1.1rem;margin:16px 0 4px}
+.bien{color:var(--vert-f)}.mal{color:var(--orange-f)}
+.revue{margin-top:22px;max-height:230px;overflow:auto;padding-left:20px}
+.revue li{margin-bottom:10px;line-height:1.45}
+svg{width:100%;max-height:74vh;display:block}
+/* Scène */
+.dj .lev{transition:transform .35s cubic-bezier(.3,1.8,.5,1)}
+.dj.on .lev{transform:translateY(-22px)}
+.dj .led{fill:#6d7c77;transition:fill .3s}
+.dj.on .led{fill:var(--vert)}
+.dj.trip .led{fill:#ff9a1f}
+.dj.cours .cadre{stroke:#fff;animation:puls 1.2s infinite}
+.cable{fill:none;stroke-width:5;stroke:#a9bab2}
+.flux{fill:none;stroke:var(--vert);stroke-width:5;stroke-dasharray:10 12;opacity:0;animation:flux .7s linear infinite;transition:opacity .4s}
+.fen{fill:#8fa39a;transition:fill .5s}.fen.on{fill:#ffd84a}
+.vap{fill:#fff;opacity:0}
+.marche .vap{animation:vap 4s infinite ease-out}
+.marche .vap:nth-of-type(2n){animation-delay:1.3s}.marche .vap:nth-of-type(3n){animation-delay:2.6s}
+#jauge{transition:width .6s}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+@keyframes entre{from{opacity:0;transform:translateY(14px)}}
+@keyframes secoue{25%{transform:translateX(-8px)}50%{transform:translateX(7px)}75%{transform:translateX(-4px)}}
+@keyframes puls{50%{stroke-opacity:.2}}
+@keyframes flux{to{stroke-dashoffset:-22}}
+@keyframes vap{0%{opacity:0;transform:none}25%{opacity:.95}100%{opacity:0;transform:translate(26px,-34px)}}
+@media(max-width:820px){main{grid-template-columns:minmax(0,1fr);gap:18px;padding:18px;align-items:start}#scene{order:-1}svg{max-height:34vh}header{padding:12px 18px;gap:12px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.marche .vap{opacity:.8}}
+</style>
+</head>
+<body>
+<header><b>Qualité nucléaire</b><span id="score">0 point</span><button id="son" aria-pressed="true">Son activé</button></header>
+<main>
+<section id="jeu"></section>
+<div id="scene">
+<svg id="svg" viewBox="0 0 400 500" role="img" aria-label="Armoire électrique à dix disjoncteurs alimentant une centrale">
+  <g id="centrale">
+    <circle class="vap" cx="98" cy="40" r="14"/><circle class="vap" cx="116" cy="38" r="17"/><circle class="vap" cx="132" cy="42" r="12"/>
+    <path d="M78 48H152C146 82 150 108 164 142H66C80 108 84 82 78 48Z" fill="#c3d1ca"/>
+    <path d="M78 48H152L150 62H80Z" fill="#3dcd58"/>
+    <path d="M190 142V88A32 32 0 0 1 254 88V142Z" fill="#d5dfda"/>
+    <rect x="254" y="98" width="86" height="44" fill="#b4c5bc"/>
+    <g id="fens"></g>
+    <path d="M40 142H360" stroke="#7d9188" stroke-width="4"/>
+  </g>
+  <path class="cable" d="M200 144V182"/><path class="flux" id="flux" d="M200 182V144"/>
+  <rect x="40" y="182" width="320" height="300" rx="10" fill="#33433d"/>
+  <rect x="52" y="194" width="296" height="276" rx="5" fill="#40534c"/>
+  <rect x="68" y="208" width="264" height="14" rx="7" fill="#22302b"/>
+  <rect id="jauge" x="68" y="208" width="0" height="14" rx="7" fill="#3dcd58"/>
+  <g id="djs"></g>
+</svg></div>
+</main>
+<canvas id="fx" aria-hidden="true"></canvas>
+<script>
+// Questions : la première réponse est la bonne (l'ordre est mélangé à l'affichage).
+const Q=[
+["À qui s'adresse la norme ISO 19443 ?",["Aux organismes de la chaîne d'approvisionnement du nucléaire","Uniquement aux exploitants de centrales nucléaires","À toutes les entreprises du secteur de l'énergie"],"Elle vise les fournisseurs de produits et services importants pour la sûreté nucléaire, à tous les niveaux de la chaîne."],
+["Sur quelle norme l'ISO 19443 est-elle construite ?",["ISO 14001, management environnemental","ISO 9001, management de la qualité","ISO 45001, santé et sécurité au travail"],"Elle reprend l'ISO 9001:2015 et y ajoute des exigences propres au nucléaire.",1],
+["Que désigne le sigle ITNS ?",["Un élément ou une activité important pour la sûreté nucléaire","Un indicateur technique de niveau de service","Une inspection technique nucléaire systématique"],"ITNS signifie « Important To Nuclear Safety ». Identifier ces éléments est la base de tout le système."],
+["En quoi consiste l'approche graduée ?",["Adapter le niveau d'exigence à l'importance pour la sûreté","Appliquer les mêmes contrôles à tous les produits","Déployer la norme service par service, sur plusieurs années"],"Plus l'enjeu de sûreté est fort, plus les contrôles, la documentation et la surveillance sont poussés."],
+["Que recouvre le sigle CFSI ?",["Les articles contrefaits, frauduleux ou suspects","Les composants fabriqués sans inspection finale","Les certificats fournis par un sous-traitant"],"« Counterfeit, Fraudulent and Suspect Items ». L'organisme doit les prévenir, les détecter et les traiter."],
+["Vous recevez des disjoncteurs dont le certificat semble falsifié. Que faites-vous ?",["Je les isole, je les identifie et je donne l'alerte","Je les monte si l'essai électrique est correct","Je les renvoie discrètement au fournisseur"],"Isoler évite toute utilisation, et l'alerte permet d'enquêter. Un renvoi discret pourrait remettre l'article en circulation."],
+["Un délai client serré entre en conflit avec une exigence de sûreté. Qu'est-ce qui prime ?",["La sûreté nucléaire","Le délai contractuel","Le choix du chef de projet, au cas par cas"],"C'est le cœur de la culture de sûreté : elle passe avant les coûts et les délais."],
+["Quelle attitude illustre le mieux la culture de sûreté ?",["S'interroger et signaler tout doute, même minime","Faire confiance aux habitudes des anciens","Attendre l'audit pour signaler un écart"],"L'attitude interrogative et la remontée d'information sans crainte sont attendues de chacun, pas seulement du service qualité."],
+["Vous sous-traitez une activité ITNS. Que deviennent les exigences applicables ?",["Elles sont transmises au sous-traitant, et vous en restez responsable","Elles sont entièrement transférées au sous-traitant","Elles ne s'appliquent plus si le sous-traitant est certifié ISO 9001"],"Les exigences pertinentes se répercutent en cascade, mais sous-traiter ne dégage pas de sa responsabilité."],
+["Vous découvrez une erreur sur un produit ITNS déjà livré. Quelle est la bonne réaction ?",["La déclarer et informer les parties concernées","La corriger discrètement à la prochaine maintenance","La noter et attendre une réclamation du client"],"Une non-conformité se déclare, même après livraison, pour évaluer son impact sur la sûreté."]
+];
+const $=s=>document.querySelector(s),jeu=$('#jeu'),calme=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let i,bon,pts,serie,rates,son=true,ac;
+
+$('#djs').innerHTML=Q.map((_,n)=>`<g class="dj" transform="translate(${68+n%5*54} ${240+(n/5|0)*114})"><rect class="cadre" width="48" height="98" rx="4" fill="#eef3f0" stroke="#22302b" stroke-width="3"/><circle class="led" cx="24" cy="14" r="5"/><rect x="14" y="27" width="20" height="46" rx="3" fill="#22302b"/><rect class="lev" x="11" y="51" width="26" height="18" rx="3" fill="#00752a"/><text x="24" y="90" text-anchor="middle" font-size="12" font-weight="700" fill="#17302a">Q${n+1}</text></g>`).join('');
+$('#fens').innerHTML=Q.map((_,n)=>`<rect class="fen" x="${262+n%5*15}" y="${106+(n/5|0)*16}" width="9" height="9"/>`).join('');
+const djs=[...document.querySelectorAll('.dj')],fens=[...document.querySelectorAll('.fen')];
+
+function bip(notes,type='sine'){
+  if(!son)return;
+  try{ac=ac||new AudioContext();ac.resume();
+  notes.forEach((f,k)=>{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+k*.1;o.type=type;o.frequency.value=f;g.gain.setValueAtTime(.1,t);g.gain.exponentialRampToValueAtTime(.001,t+.25);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.26)})}catch(e){}
+}
+$('#son').onclick=e=>{son=!son;e.target.textContent=son?'Son activé':'Son coupé';e.target.setAttribute('aria-pressed',son)};
+
+function majScene(){
+  $('#score').textContent=pts+(pts>1?' points':' point');
+  $('#jauge').setAttribute('width',264*bon/Q.length);$('#jauge').style.width=264*bon/Q.length+'px';
+  $('#flux').style.opacity=bon?1:0;
+  fens.forEach((f,n)=>f.classList.toggle('on',n<bon));
+  $('#centrale').classList.toggle('marche',bon>=7);
+}
+function accueil(){
+  i=bon=pts=serie=0;rates=[];djs.forEach(d=>d.classList.remove('on','trip','cours'));majScene();
+  jeu.innerHTML=`<h1>Mettez la centrale sous tension</h1><p>Dix questions sur l'ISO 19443. Chaque bonne réponse enclenche un disjoncteur, et il en faut sept pour démarrer la centrale.</p><p style="margin-top:12px">Pas de chronomètre : ici, la sûreté passe avant la vitesse.</p><button class="go">Commencer</button>`;
+  $('.go').onclick=()=>{bip([440,660]);question()};
+}
+function question(){
+  const [q,reps,,b=0]=Q[i],ordre=reps.map((_,n)=>n);
+  for(let n=ordre.length;n>1;){const r=Math.random()*n--|0;[ordre[n],ordre[r]]=[ordre[r],ordre[n]]}
+  djs.forEach((d,n)=>d.classList.toggle('cours',n===i));
+  jeu.innerHTML=`<span class="num">Question ${i+1} sur ${Q.length}</span><h2 tabindex="-1" style="outline:0">${q}</h2>${ordre.map((o,n)=>`<button class="rep" data-o="${o}" style="animation-delay:${n*80}ms"><kbd>${n+1}</kbd><span>${reps[o]}</span></button>`).join('')}<div aria-live="polite" id="zone"></div>`;
+  $('h2').focus({preventScroll:true});
+  jeu.querySelectorAll('.rep').forEach(x=>x.onclick=()=>repondre(x,b));
+}
+function repondre(btn,b){
+  const ok=+btn.dataset.o===b,d=djs[i];let gain=0;
+  jeu.querySelectorAll('.rep').forEach(x=>{x.disabled=true;x.style.animationDelay='0s';x.classList.add(+x.dataset.o===b?'ok':x===btn?'ko':'off')});
+  d.classList.remove('cours');
+  if(ok){gain=100+20*serie++;bon++;pts+=gain;d.classList.add('on');bip([523,659,784]);const r=d.getBoundingClientRect();etincelles(r.x+r.width/2,r.y+r.height/2,26)}
+  else{serie=0;rates.push(i);d.classList.add('trip');bip([200,140],'square')}
+  majScene();
+  const fin=i===Q.length-1;
+  $('#zone').innerHTML=`<div id="retour"><strong class="${ok?'bien':'mal'}">${ok?`Disjoncteur enclenché, +${gain} points${serie>1?` (série de ${serie})`:''}`:'Le disjoncteur a déclenché'}</strong><p>${Q[i][2]}</p><button class="go">${fin?'Voir le résultat':'Question suivante'}</button></div>`;
+  const s=$('.go');s.focus({preventScroll:true});s.scrollIntoView({block:'nearest',behavior:calme?'auto':'smooth'});
+  s.onclick=()=>{i++;fin?resultat():question()};
+}
+function resultat(){
+  const ok=bon>=7;
+  jeu.innerHTML=`<span class="num">${bon} bonne${bon>1?'s':''} réponse${bon>1?'s':''} sur ${Q.length}, ${pts} point${pts>1?'s':''}</span><h1>${bon===10?'Sans faute, pleine puissance !':ok?'La centrale est sous tension !':'Démarrage reporté'}</h1><p>${bon===10?'Tous les disjoncteurs sont enclenchés.':ok?'Bon niveau. Voici les points à revoir :':'Il faut sept disjoncteurs enclenchés. Relisez ces points, puis réessayez :'}</p>${rates.length?`<ul class="revue" tabindex="0">${rates.map(n=>`<li><b>${Q[n][0]}</b><br>${Q[n][1][Q[n][3]||0]}</li>`).join('')}</ul>`:''}<button class="go">Rejouer</button>`;
+  $('.go').onclick=accueil;$('.go').focus({preventScroll:true});scrollTo(0,0);
+  if(ok){bip([523,659,784,1047,1319]);for(let k=0;k<5;k++)setTimeout(()=>etincelles(innerWidth*(.15+.175*k),innerHeight*.35,45),k*220)}else bip([330,262]);
+}
+addEventListener('keydown',e=>{const b=jeu.querySelectorAll('.rep')[e.key-1];if(b&&!b.disabled&&!e.repeat)b.click()});
+
+// Étincelles et confettis
+const c=$('#fx'),x=c.getContext('2d');let P=[];
+function etincelles(px,py,n){
+  if(calme)return;const vide=!P.length;
+  while(n--){const a=Math.random()*6.28,v=2+Math.random()*7;P.push({x:px,y:py,vx:Math.cos(a)*v,vy:Math.sin(a)*v-3,l:1,t:3+Math.random()*5,c:['#3dcd58','#00752a','#ffd84a','#fff'][Math.random()*4|0]})}
+  if(vide){c.width=innerWidth;c.height=innerHeight;requestAnimationFrame(anime)}
+}
+function anime(){
+  x.clearRect(0,0,c.width,c.height);
+  P=P.filter(p=>(p.l-=.015)>0);
+  for(const p of P){p.x+=p.vx;p.y+=p.vy;p.vy+=.18;x.globalAlpha=p.l;x.fillStyle=p.c;x.fillRect(p.x,p.y,p.t,p.t)}
+  if(P.length)requestAnimationFrame(anime);
+}
+accueil();
+</script>
+</body>
+</html>
