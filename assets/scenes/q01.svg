@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="sc" viewBox="0 0 640 480">
+<rect width="640" height="480" fill="#E9F2EC"/>
+<path d="M0 190Q120 130 250 172T480 160T640 184V480H0z" fill="#D3E0D8"/>
+<path d="M0 262Q200 224 380 250T640 244V480H0z" fill="#C3D3CA"/>
+<g fill="none" stroke-linecap="round">
+  <g stroke="#0B3B24" stroke-width="22"><path d="M290 186C260 250 120 220 112 330"/><path d="M320 186V330"/><path d="M350 186C380 250 520 220 528 330"/></g>
+  <g stroke="#8FA39A" stroke-width="14"><path d="M290 186C260 250 120 220 112 330"/><path d="M320 186V330"/><path d="M350 186C380 250 520 220 528 330"/></g>
+  <g stroke="#3DCD58" stroke-width="14"><path class="trace" pathLength="1" d="M290 186C260 250 120 220 112 330"/><path class="trace" pathLength="1" style="--d:250ms" d="M320 186V330"/><path class="trace" pathLength="1" style="--d:500ms" d="M350 186C380 250 520 220 528 330"/></g>
+</g>
+<use href="#b-centrale" x="180" y="38" width="280" height="150"/>
+<!-- Atelier -->
+<g class="c" fill="#B4C1BA"><path d="M32 408V322l40-26v26l40-26v26l40-26v26h40v86z"/><path d="M52 340h32v22H52zM102 340h32v22h-32z" fill="#E9F2EC"/><path d="M146 366h30v42h-30z" fill="#8FA39A"/></g>
+<!-- Bureau d'études -->
+<g class="c" fill="#B4C1BA"><path d="M256 408V300h128v108z"/><path d="M272 316h26v24h-26zM307 316h26v24h-26zM342 316h26v24h-26zM272 354h26v24h-26zM342 354h26v24h-26z" fill="#E9F2EC"/><path d="M307 362h26v46h-26z" fill="#8FA39A"/></g>
+<!-- Laboratoire -->
+<g class="c" fill="#B4C1BA"><path d="M448 408v-84h160v84z"/><path d="M462 324a34 28 0 0 1 68 0z" fill="#8FA39A"/><path d="M552 338h16v18l14 32h-44l14-32z" fill="#E9F2EC"/><path d="M466 344h50v26h-50z" fill="#E9F2EC"/></g>
+<!-- Sous tension -->
+<g fill="#3DCD58"><g class="exp" style="--d:700ms"><path d="M54 342h28v18H54zM104 342h28v18h-28z"/></g><g class="exp" style="--d:950ms"><path d="M274 318h22v20h-22zM309 318h22v20h-22zM344 318h22v20h-22zM274 356h22v20h-22zM344 356h22v20h-22z"/></g><g class="exp" style="--d:1200ms"><path d="M468 346h46v22h-46zM549 366h22l9 20h-40z"/></g></g>
+<path class="t" d="M0 408H640"/>
+<g class="note exp" style="--d:1300ms"><path d="M452 104H474V44"/><rect x="452" y="14" width="172" height="46" rx="10"/><text x="538" y="47">Exploitant</text></g>
+<g class="note exp" style="--d:1700ms"><path d="M112 408v24M320 408v14H200v10"/><rect x="20" y="426" width="192" height="46" rx="10"/><text x="116" y="459">Fournisseur</text></g>
+<g class="note exp" style="--d:2100ms"><path d="M528 408v24"/><rect x="414" y="426" width="212" height="46" rx="10"/><text x="520" y="459">Sous-traitant</text></g>
+</svg>

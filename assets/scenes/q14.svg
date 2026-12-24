@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="sc" viewBox="0 0 640 480">
+<rect width="640" height="480" fill="#E9F2EC"/>
+<path d="M0 26H380M0 40H380" stroke="#D3E0D8" stroke-width="6"/>
+<path class="c" d="M-6 440H646V490H-6z" fill="#A5B8AE"/>
+<!-- Carton ouvert -->
+<g class="c"><path d="M44 128L74 92H348L378 128z" fill="#9C7A4C"/><path d="M90 128v-20q14-16 28 0t28 0 28 0 28 0 28 0 28 0 28 0 28 0v20z" fill="#fff"/><path d="M18 128L2 78l58-16 24 66z" fill="#E8CFA8"/><path d="M404 128l-10-52-58-14-20 66z" fill="#E8CFA8"/><rect x="18" y="128" width="386" height="338" rx="4" fill="#D9B88A"/></g>
+<!-- Scellé : bande légèrement décollée -->
+<g class="c"><path d="M30 178H200V226H30z" fill="#C39C64" stroke="none" opacity=".55"/><path d="M30 170H158L196 150L190 194L160 214H30z" fill="#F4E6CF"/><path d="M158 170L160 214" fill="none" stroke-width="3"/><path d="M196 150l-20 22 14 22" fill="#fff"/><path d="M44 178l8 28M62 178l8 28" fill="none" stroke-width="3" opacity=".5"/></g>
+<text x="78" y="199" font-size="20" font-weight="900">SCELLÉ</text>
+<!-- Pictogrammes de manutention -->
+<g class="t"><path d="M46 424V382M34 394l12-14 12 14M66 424V382M54 394l12-14 12 14M32 432H80"/><path d="M98 378h28l-4 22q-10 10-20 0zM112 406v24M100 432h24"/><path d="M144 404a26 26 0 0 1 52 0zM170 404v22q0 8-9 6M154 380v-8M170 372v-8M186 380v-8"/></g>
+<!-- Étiquette du carton -->
+<rect class="c" x="218" y="202" width="176" height="248" rx="6" fill="#fff"/>
+<text x="232" y="238" font-size="22">Lot</text><text x="232" y="276" font-size="32" font-weight="900">LT-4471</text>
+<path d="M218 296H394M218 374H394" stroke="#B9C9C0" stroke-width="3"/>
+<g><rect x="246" y="314" width="4" height="44"/><rect x="255" y="314" width="2" height="44"/><rect x="262" y="314" width="6" height="44"/><rect x="273" y="314" width="2" height="44"/><rect x="280" y="314" width="3" height="44"/><rect x="288" y="314" width="5" height="44"/><rect x="298" y="314" width="2" height="44"/><rect x="305" y="314" width="4" height="44"/><rect x="314" y="314" width="2" height="44"/><rect x="321" y="314" width="6" height="44"/><rect x="332" y="314" width="3" height="44"/><rect x="340" y="314" width="2" height="44"/><rect x="347" y="314" width="5" height="44"/><rect x="357" y="314" width="2" height="44"/><rect x="364" y="314" width="3" height="44"/></g>
+<text x="232" y="404" font-size="22">Quantité</text><text x="232" y="438" font-size="32" font-weight="900">12</text>
+<!-- Bon de commande -->
+<g class="c"><path d="M418 14H626V122H418z" fill="#fff"/></g>
+<text x="430" y="42" font-size="22">Commande</text><text x="430" y="76" font-size="30" font-weight="900">Voltarys</text><text x="430" y="108" font-size="24">12 pièces</text>
+<!-- Certificat -->
+<g class="c"><path d="M418 138H626V300H418z" fill="#fff"/><path d="M430 178H614" stroke-width="3"/></g>
+<text x="430" y="167" font-size="24">Certificat</text><text x="452" y="238" font-size="22">Lot</text><text x="452" y="276" font-size="32" font-weight="900">LT-4417</text>
+<!-- Pièce -->
+<g class="c"><path d="M446 322H598V346H612V430H598V454H446V430H432V346H446z" fill="#E9F2EC"/><rect x="496" y="388" width="52" height="50" rx="6" fill="#0B3B24"/><rect x="490" y="412" width="64" height="20" rx="4" fill="#fff"/></g>
+<text x="522" y="374" font-size="30" font-weight="900" text-anchor="middle">Voltaris</text>
+<!-- Zones cliquables : lues par inspection.js -->
+<g fill="none"><rect data-zone="lot" x="222" y="208" width="400" height="86"/><rect data-zone="marque" x="430" y="318" width="184" height="140"/><rect data-zone="scelle" x="24" y="142" width="180" height="92"/><rect data-zone="picto" x="24" y="354" width="180" height="90"/><rect data-zone="code" x="222" y="299" width="168" height="72"/><rect data-zone="quantite" x="222" y="377" width="168" height="72"/></g>
+<!-- Explication -->
+<g stroke="#B3261E" stroke-width="6"><path class="trace" pathLength="1" style="--d:300ms" d="M232 286H358"/><path class="trace" pathLength="1" style="--d:500ms" d="M362 266H448"/><path class="trace" pathLength="1" style="--d:700ms" d="M452 286H578"/><path class="trace" pathLength="1" style="--d:1100ms" d="M430 86H552"/><path class="trace" pathLength="1" style="--d:1300ms" d="M556 66H633V364H584"/><path class="trace" pathLength="1" style="--d:1600ms" d="M464 382H580"/></g>
+</svg>

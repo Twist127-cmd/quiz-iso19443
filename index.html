@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:">
+<title>Qualité nucléaire – Quiz ISO 19443</title>
+<meta name="description" content="Vingt questions pour comprendre l'ISO 19443 et mettre la centrale sous tension.">
+<meta name="theme-color" content="#0B3B24">
+<link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="./assets/fonts/nunito-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./css/tokens.css">
+<link rel="stylesheet" href="./css/base.css">
+<link rel="stylesheet" href="./css/components.css">
+<link rel="stylesheet" href="./css/scenes.css">
+<script type="module" src="./js/main.js"></script>
+</head>
+<body>
+<a class="evitement" href="#ecran">Aller au contenu</a>
+<header class="entete">
+  <button type="button" class="marque" id="accueil" aria-label="Qualité nucléaire, retour à l'accueil">
+    <img id="logo" src="./assets/brand/logo.svg" alt="" hidden><span>Qualité nucléaire</span>
+  </button>
+  <button type="button" class="btn-discret" id="son" aria-pressed="true">Son activé</button>
+</header>
+<main id="ecran" tabindex="-1"><noscript>Ce quiz a besoin de JavaScript pour fonctionner.</noscript></main>
+<div id="annonce" class="sr" aria-live="polite"></div>
+<div id="bibliotheque" hidden></div>
+<footer class="pied">
+  <p>Outil de sensibilisation interne. Il ne remplace pas le texte officiel de la norme. Contenu fondé sur l'ISO 19443:2018.</p>
+  <p>Vos réponses restent dans ce navigateur : aucune donnée n'est envoyée.</p>
+</footer>
+</body>
+</html>

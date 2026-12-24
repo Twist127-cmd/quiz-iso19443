@@ -1,0 +1,17 @@
+/* Vocabulaire commun aux scènes. --d fixe le retard d'apparition. */
+.sc{font-family:Nunito,Arial,sans-serif;font-weight:700;fill:var(--vert-nuit)}
+.sc .c{stroke:var(--vert-nuit);stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.sc .t{fill:none;stroke:var(--vert-nuit);stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.sc .exp{opacity:0;transition:opacity .5s var(--d,0ms) var(--courbe),transform .7s var(--d,0ms) var(--courbe)}
+.sc .monte{transform:translateY(28px)}
+.sc .tombe{transform:translateY(-28px)}
+.sc .trace{fill:none;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;opacity:0;transition:stroke-dashoffset .9s var(--d,0ms) var(--courbe),opacity .1s var(--d,0ms)}
+.sc[data-phase=explication] .exp{opacity:1;transform:none}
+.sc[data-phase=explication] .trace{stroke-dashoffset:0;opacity:1}
+.sc .note rect{fill:#fff;stroke:var(--vert-nuit);stroke-width:4}
+.sc .note text{font-size:28px;font-weight:900;text-anchor:middle}
+.sc .note path{fill:none;stroke:var(--vert-nuit);stroke-width:4;stroke-linecap:round}
+@media(prefers-reduced-motion:reduce){
+  .sc .exp,.sc .trace{transition:opacity 150ms!important;transform:none}
+  .sc .trace{stroke-dashoffset:0}
+}

@@ -1,0 +1,8 @@
+@font-face{font-family:Nunito;src:url("../assets/fonts/nunito-latin-wght.woff2") format("woff2");font-weight:200 1000;font-display:swap}
+:root{
+  --vert-vif:#3DCD58;--vert-action:#00752A;--vert-nuit:#0B3B24;
+  --encre:#17302A;--encre-2:#4A5F57;--fond:#E9F2EC;--surface:#FFFFFF;--alerte:#B3261E;
+  --ligne:#B9C9C0;--champ:#6F857B;--vert-pale:#DDF6E2;--alerte-pale:#FBE9E7;
+  --r-commande:8px;--r-panneau:16px;--ombre:0 2px 10px rgb(11 59 36 / .10);
+  --courbe:cubic-bezier(.2,.8,.2,1);--rapide:200ms;
+}

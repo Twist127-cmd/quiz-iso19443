@@ -1,0 +1,397 @@
+{
+  "meta": {
+    "titre": "Qualité nucléaire",
+    "norme": "ISO 19443:2018",
+    "seuil": 14,
+    "miseAJour": "2026-12",
+    "validePar": ""
+  },
+  "chapitres": [
+    { "id": 1, "titre": "Les fondamentaux", "accroche": "À quoi sert la norme, et pour qui ?" },
+    { "id": 2, "titre": "La culture de sûreté", "accroche": "La sûreté se joue dans chaque décision." },
+    { "id": 3, "titre": "IPSN et approche graduée", "accroche": "Mettre la rigueur là où elle compte." },
+    { "id": 4, "titre": "Achats et articles CFS", "accroche": "Ne rien laisser entrer de douteux." },
+    { "id": 5, "titre": "Réaliser et prouver", "accroche": "Bien faire, et pouvoir le démontrer." }
+  ],
+  "questions": [
+    {
+      "id": 1, "chapitre": 1, "type": "qcm", "article": "1",
+      "question": "À qui s'adresse l'ISO 19443 ?",
+      "options": [
+        { "texte": "Aux fournisseurs du nucléaire dont les produits ou services sont importants pour la sûreté", "correct": true },
+        { "texte": "Aux seuls exploitants de centrales, qui portent la responsabilité de la sûreté du site", "correct": false },
+        { "texte": "Aux autorités de contrôle, pour harmoniser leurs inspections d'un pays à l'autre", "correct": false },
+        { "texte": "À toute entreprise industrielle certifiée ISO 9001, quel que soit son secteur d'activité", "correct": false }
+      ],
+      "explication": "La norme vise les organisations de la chaîne d'approvisionnement du nucléaire civil qui fournissent des produits ou services importants pour la sûreté nucléaire (IPSN). Un fabricant de tableaux électriques est donc concerné autant qu'un chaudronnier.",
+      "terrain": "Un tableau basse tension qui alimente un système de sûreté entre dans ce cadre, même s'il est fabriqué loin de toute centrale.",
+      "aRetenir": "L'ISO 19443 est la norme qualité de la chaîne d'approvisionnement nucléaire.",
+      "image": {
+        "question": "Une centrale au loin, reliée par des routes à plusieurs bâtiments : atelier, bureau d'études, laboratoire. Tous sont gris.",
+        "explication": "Les routes s'illuminent depuis la centrale jusqu'à chaque fournisseur. Annotations : « Exploitant », « Fournisseur », « Sous-traitant ».",
+        "legende": "La sûreté de la centrale dépend de chaque maillon qui la fournit.",
+        "alt": "Une centrale reliée par des routes à un atelier, un bureau d'études et un laboratoire."
+      }
+    },
+    {
+      "id": 2, "chapitre": 1, "type": "qcm", "article": "Introduction",
+      "question": "Quel est le lien entre l'ISO 19443:2018 et l'ISO 9001:2015 ?",
+      "options": [
+        { "texte": "Elle la remplace entièrement pour les entreprises qui travaillent dans le nucléaire", "correct": false },
+        { "texte": "Elle en reprend les exigences et y ajoute celles propres à la sûreté nucléaire", "correct": true },
+        { "texte": "Elle en est une version allégée, limitée aux contrôles réalisés en fin de fabrication", "correct": false },
+        { "texte": "Elle est indépendante et repose sur une structure de chapitres différente", "correct": false }
+      ],
+      "explication": "L'ISO 19443:2018 intègre le texte de l'ISO 9001:2015 et le complète, article par article, par des exigences spécifiques au nucléaire. Un système qualité ISO 9001 solide est donc une base, pas un point d'arrivée.",
+      "terrain": "Notre système qualité reste le même. Certaines activités demandent simplement des preuves et des précautions supplémentaires.",
+      "aRetenir": "ISO 19443 = ISO 9001 + exigences de sûreté nucléaire.",
+      "image": {
+        "question": "Un socle de blocs gris assemblés, avec un espace vide au-dessus.",
+        "explication": "Des blocs verts descendent et s'emboîtent sur le socle. Annotations : « Socle ISO 9001 », « Compléments nucléaires ».",
+        "legende": "Les blocs verts s'ajoutent au socle : ils ne le remplacent pas.",
+        "alt": "Un socle constitué de blocs assemblés, sous un espace vide."
+      }
+    },
+    {
+      "id": 3, "chapitre": 1, "type": "qcm", "article": "3.5",
+      "question": "Qu'est-ce qui rend un article « IPSN » (important pour la sûreté nucléaire) ?",
+      "options": [
+        { "texte": "Son prix d'achat dépasse un seuil fixé par le client dans le contrat", "correct": false },
+        { "texte": "Il est installé à l'intérieur du périmètre clôturé de la centrale", "correct": false },
+        { "texte": "Sa défaillance pourrait conduire à une exposition indue aux rayonnements", "correct": true },
+        { "texte": "Il est fabriqué sur mesure et ne figure dans aucun catalogue fournisseur", "correct": false }
+      ],
+      "explication": "Le critère est la conséquence d'une défaillance : peut-elle entraîner une exposition indue des personnes ou de l'environnement aux rayonnements ? Ni le prix, ni la taille, ni l'emplacement ne suffisent à trancher.",
+      "terrain": "Un petit relais peut être IPSN alors qu'une grande armoire d'éclairage de bureau ne l'est pas.",
+      "aRetenir": "Pour savoir si un article est IPSN, demandez-vous ce qui se passe s'il tombe en panne.",
+      "image": {
+        "question": "Une balance d'atelier : un petit relais d'un côté, une grande armoire de l'autre.",
+        "explication": "Un trait relie le relais à une pompe de refroidissement et l'armoire à une lampe de bureau. La balance penche du côté du relais. Annotations : « Fonction de sûreté », « Éclairage de bureau ».",
+        "legende": "Le petit relais pèse plus lourd, car sa panne touche une fonction de sûreté.",
+        "alt": "Une balance avec un petit relais d'un côté et une grande armoire électrique de l'autre."
+      }
+    },
+    {
+      "id": 4, "chapitre": 1, "type": "multi", "article": "0.2",
+      "question": "Quels sont les trois principes que l'ISO 19443 ajoute aux principes de management de la qualité ?",
+      "options": [
+        { "texte": "La culture de sûreté nucléaire", "correct": true },
+        { "texte": "La détermination des articles et activités IPSN", "correct": true },
+        { "texte": "L'approche graduée des exigences qualité", "correct": true },
+        { "texte": "La réduction continue des coûts de contrôle", "correct": false },
+        { "texte": "La certification individuelle de chaque produit", "correct": false },
+        { "texte": "La sous-traitance systématique des vérifications", "correct": false }
+      ],
+      "explication": "Aux sept principes de l'ISO 9001 s'ajoutent la culture de sûreté, l'identification de ce qui est IPSN et l'approche graduée. Ces trois idées structurent toute la norme.",
+      "terrain": "Dans l'ordre : je place la sûreté en premier, je repère ce qui compte, j'adapte mon niveau de rigueur.",
+      "aRetenir": "Culture de sûreté, IPSN, approche graduée : les trois piliers.",
+      "image": {
+        "question": "Un fronton de bâtiment, avec trois emplacements de piliers vides.",
+        "explication": "Trois piliers verts montent l'un après l'autre et soutiennent le fronton. Annotations : une par principe.",
+        "legende": "Retirez un pilier et l'ensemble ne tient plus.",
+        "alt": "Un fronton de bâtiment au-dessus de trois emplacements de piliers vides."
+      }
+    },
+    {
+      "id": 5, "chapitre": 2, "type": "qcm", "article": "5.1.3",
+      "question": "Le planning est serré et le budget dépassé. Que demande la culture de sûreté au moment de décider ?",
+      "options": [
+        { "texte": "De donner la priorité au délai, puis de corriger les écarts après la livraison", "correct": false },
+        { "texte": "De laisser le client arbitrer seul, puisque c'est lui qui exploite l'installation", "correct": false },
+        { "texte": "De répartir l'effort à parts égales entre le coût, le délai et la sûreté", "correct": false },
+        { "texte": "De tenir compte du coût et du délai sans jamais compromettre la sûreté", "correct": true }
+      ],
+      "explication": "Coût, délai et qualité restent des sujets légitimes, mais la décision ne doit pas compromettre la sûreté nucléaire. La direction doit le montrer dans ses propres arbitrages.",
+      "terrain": "Mieux vaut annoncer un retard de deux jours que livrer avec un essai non réalisé.",
+      "aRetenir": "On négocie un délai, pas la sûreté.",
+      "image": {
+        "question": "Un responsable devant trois manettes marquées « Coût », « Délai » et « Sûreté », toutes à mi-course.",
+        "explication": "Les manettes Coût et Délai bougent. La manette Sûreté monte au maximum et un cadenas s'y ferme. Annotations : « Ajustable », « Non négociable ».",
+        "legende": "Deux manettes se règlent, la troisième est verrouillée en position haute.",
+        "alt": "Un responsable devant trois manettes marquées Coût, Délai et Sûreté."
+      }
+    },
+    {
+      "id": 6, "chapitre": 2, "type": "qcm", "article": "5.3",
+      "question": "La direction désigne un responsable chargé de la qualité et de la sûreté nucléaire. Que doit-elle lui garantir ?",
+      "options": [
+        { "texte": "Un rattachement au responsable de production pour décider plus vite", "correct": false },
+        { "texte": "Une indépendance, une autorité et un accès direct à la direction", "correct": true },
+        { "texte": "Une délégation limitée à la rédaction et au classement des procédures", "correct": false },
+        { "texte": "Un droit de regard réservé aux dossiers déjà refusés par le client", "correct": false }
+      ],
+      "explication": "Cette personne doit pouvoir dire non. Pour cela, elle a besoin d'indépendance dans l'organisation, d'une autorité réelle et d'un accès sans filtre à la direction.",
+      "terrain": "Si une expédition pose un problème de sûreté, elle peut alerter la direction sans passer par la hiérarchie de production.",
+      "aRetenir": "Indépendance, autorité, accès direct à la direction.",
+      "image": {
+        "question": "Un organigramme simple : direction, production, achats, et une case qualité encore non reliée.",
+        "explication": "Un trait vert direct relie la qualité à la direction, sans passer par la production. Annotations : « Indépendance », « Accès direct ».",
+        "legende": "Le lien vert contourne la production : l'alerte arrive sans filtre.",
+        "alt": "Un organigramme avec direction, production, achats et une case qualité non reliée."
+      }
+    },
+    {
+      "id": 7, "chapitre": 2, "type": "qcm", "article": "7.3",
+      "question": "Un opérateur câble un équipement IPSN. Que doit-il savoir, en plus de son geste technique ?",
+      "options": [
+        { "texte": "L'importance de sa tâche et l'effet possible d'une erreur sur la sûreté", "correct": true },
+        { "texte": "Le fonctionnement détaillé du réacteur auquel l'équipement est destiné", "correct": false },
+        { "texte": "Le montant des pénalités prévues au contrat en cas de retard de livraison", "correct": false },
+        { "texte": "Le texte de la norme, qu'il doit être capable de réciter pendant un audit", "correct": false }
+      ],
+      "explication": "Les personnes qui réalisent des articles IPSN doivent comprendre pourquoi leur travail compte et ce qu'une erreur pourrait provoquer. Cette compréhension aide à repérer une anomalie que la procédure n'avait pas prévue.",
+      "terrain": "« Ce câble alimente une pompe de secours » marque davantage que « respecter le couple de serrage ».",
+      "aRetenir": "Savoir faire, et savoir pourquoi.",
+      "image": {
+        "question": "Un opérateur serre une borne dans une armoire. Au-dessus de lui, une bulle de pensée vide.",
+        "explication": "Un trait lumineux part de la borne, traverse le câble et arrive à une pompe, puis à la centrale, dans la bulle. Annotations : « Mon geste », « Son effet ».",
+        "legende": "Suivez le trait : une borne bien serrée agit jusqu'à la centrale.",
+        "alt": "Un opérateur serre une borne dans une armoire électrique, une bulle de pensée vide au-dessus de lui."
+      }
+    },
+    {
+      "id": 8, "chapitre": 2, "type": "vrai_faux", "article": "5.1.3",
+      "question": "Vous découvrez votre propre erreur sur un équipement déjà expédié. Vrai ou faux : il faut la signaler, même si personne ne l'a remarquée.",
+      "options": [
+        { "texte": "Vrai", "correct": true },
+        { "texte": "Faux", "correct": false }
+      ],
+      "explication": "Vrai. Une culture de sûreté repose sur la remontée transparente des problèmes. Une erreur signalée tôt peut être corrigée et servir de retour d'expérience ; une erreur cachée reste dans l'installation.",
+      "terrain": "Prévenez votre responsable et la qualité tout de suite, avec la référence et le numéro de série.",
+      "aRetenir": "Signaler son erreur est un acte de sûreté.",
+      "image": {
+        "question": "Un camion s'éloigne de l'atelier. Une personne tient une fiche et regarde le téléphone.",
+        "explication": "Elle décroche, une onde part du téléphone et rattrape le camion, qui s'arrête. Annotations : « Alerte », « Retour d'expérience ».",
+        "legende": "L'alerte va plus vite que le camion, à condition d'être donnée.",
+        "alt": "Un camion quitte un atelier pendant qu'une personne regarde un téléphone, une fiche à la main."
+      }
+    },
+    {
+      "id": 9, "chapitre": 3, "type": "ordre", "article": "6.1.3 et 6.1.4",
+      "question": "Remettez dans l'ordre la démarche appliquée à un produit destiné au nucléaire.",
+      "elements": [
+        "Décomposer le produit en articles et en activités",
+        "Évaluer l'effet d'une défaillance de chacun sur la sûreté",
+        "Classer chacun : IPSN ou non IPSN",
+        "Adapter les exigences qualité selon l'importance pour la sûreté"
+      ],
+      "explication": "On ne classe pas un produit d'un seul bloc. On le décompose, on évalue l'effet des défaillances, on décide ce qui est IPSN, puis seulement on dose les exigences.",
+      "terrain": "Dans une même armoire, un relais de protection et une étiquette décorative n'ont pas le même classement.",
+      "aRetenir": "Décomposer, évaluer, classer, graduer.",
+      "image": {
+        "question": "Une armoire électrique fermée, posée sur un plan de travail.",
+        "explication": "L'armoire s'ouvre en vue éclatée. Certaines pièces reçoivent une pastille « IPSN », les autres restent neutres. Annotations numérotées de 1 à 4.",
+        "legende": "Dans un même produit, seules certaines pièces portent la pastille IPSN.",
+        "alt": "Une armoire électrique fermée sur un plan de travail."
+      }
+    },
+    {
+      "id": 10, "chapitre": 3, "type": "qcm", "article": "3.4 et 6.1.4",
+      "question": "Que signifie « approche graduée » ?",
+      "options": [
+        { "texte": "Monter progressivement en compétence, du niveau débutant au niveau expert", "correct": false },
+        { "texte": "Déployer la norme atelier par atelier, sur plusieurs années de transition", "correct": false },
+        { "texte": "Proportionner les exigences à l'importance de l'article pour la sûreté", "correct": true },
+        { "texte": "Appliquer le même niveau maximal de contrôle à toutes les pièces produites", "correct": false }
+      ],
+      "explication": "Plus un article ou une activité compte pour la sûreté, plus les exigences de qualité, de documentation et de surveillance sont élevées. L'effort se concentre là où il protège vraiment.",
+      "terrain": "Selon le cas, le dossier peut aller d'un simple certificat de conformité à des enregistrements complets conservés sur toute la durée de vie.",
+      "aRetenir": "Plus l'enjeu de sûreté est fort, plus la rigueur monte.",
+      "image": {
+        "question": "Trois pièces sur trois marches : une vis de capot, un disjoncteur, un relais de protection.",
+        "explication": "Une pile de documents et de tampons grandit au-dessus de chaque pièce, de plus en plus haute. Annotations : « Contrôle simple », « Contrôle renforcé », « Contrôle maximal ».",
+        "legende": "Comparez la hauteur des piles : elle suit l'enjeu de sûreté, pas la taille de la pièce.",
+        "alt": "Trois pièces posées sur trois marches : une vis, un disjoncteur et un relais."
+      }
+    },
+    {
+      "id": 11, "chapitre": 3, "type": "vrai_faux", "article": "1 et 6.1.4",
+      "question": "Vrai ou faux : grâce à l'approche graduée, je peux ignorer une exigence du client si l'article me semble peu critique.",
+      "options": [
+        { "texte": "Vrai", "correct": false },
+        { "texte": "Faux", "correct": true }
+      ],
+      "explication": "Faux. Les exigences de la norme complètent celles du client et de la réglementation ; elles ne les remplacent pas. Graduer consiste à adapter le niveau de rigueur de façon justifiée, pas à écarter une exigence de son propre chef.",
+      "terrain": "Si une exigence paraît disproportionnée, on pose la question au client et on garde une trace de sa réponse.",
+      "aRetenir": "Graduer n'est pas supprimer.",
+      "image": {
+        "question": "Un variateur gradué de 1 à 10, à côté d'une liste d'exigences client.",
+        "explication": "Une main tente de descendre à zéro : une butée l'arrête sur la ligne « Exigences client et réglementaires ». Annotations : « Réglable », « Butée ».",
+        "legende": "Le variateur se règle, mais jamais sous la butée.",
+        "alt": "Un variateur gradué à côté d'une liste d'exigences client."
+      }
+    },
+    {
+      "id": 12, "chapitre": 3, "type": "qcm", "article": "3.2 et 8.3.5",
+      "question": "Vous voulez utiliser un composant standard du catalogue dans un équipement IPSN. Que faut-il faire ?",
+      "options": [
+        { "texte": "L'utiliser directement, puisqu'il est déjà éprouvé dans d'autres industries", "correct": false },
+        { "texte": "Vérifier ses caractéristiques critiques, selon des conditions définies", "correct": true },
+        { "texte": "Y renoncer, car la norme interdit tout composant de qualité commerciale", "correct": false },
+        { "texte": "Demander au fournisseur une remise qui compense le risque supplémentaire", "correct": false }
+      ],
+      "explication": "Un article de qualité commerciale n'a pas été conçu selon des exigences nucléaires. Il peut être utilisé si l'organisme définit dans quelles conditions et vérifie les caractéristiques dont dépend la fonction de sûreté.",
+      "terrain": "Pour un disjoncteur du catalogue, il peut s'agir du courant de déclenchement, du temps de réponse ou de la tenue aux vibrations.",
+      "aRetenir": "Un composant du catalogue, oui, mais vérifié pour sa fonction de sûreté.",
+      "image": {
+        "question": "Un disjoncteur sort d'un carton de catalogue et arrive devant un portique fermé.",
+        "explication": "Le portique teste trois caractéristiques, qui s'allument une à une, puis s'ouvre vers une armoire IPSN. Annotations : « Déclenchement », « Temps de réponse », « Vibrations ».",
+        "legende": "Le portique ne s'ouvre que lorsque les trois voyants sont allumés.",
+        "alt": "Un disjoncteur sorti de son carton devant un portique fermé."
+      }
+    },
+    {
+      "id": 13, "chapitre": 4, "type": "association", "article": "3.3",
+      "question": "CFS : associez chaque terme à sa définition.",
+      "paires": [
+        { "terme": "Contrefait", "definition": "Imite un produit d'origine sans autorisation" },
+        { "terme": "Frauduleux", "definition": "Altéré ou présenté volontairement pour tromper" },
+        { "terme": "Suspect", "definition": "Un indice fait douter de son authenticité" }
+      ],
+      "explication": "La contrefaçon copie, la fraude trompe, le suspect interroge. Un article suspect n'est pas forcément mauvais, mais le doute suffit pour le traiter avec précaution.",
+      "terrain": "Copie de marque : contrefait. Certificat matière falsifié : frauduleux. Étiquette recollée : suspect.",
+      "aRetenir": "Copie, tromperie, doute : trois cas, une même vigilance.",
+      "image": {
+        "question": "Trois disjoncteurs presque identiques sous trois cloches de verre, sans étiquette.",
+        "explication": "Une loupe passe sur chacun et révèle un logo imité, un certificat modifié, une étiquette recollée. Annotations : « Contrefait », « Frauduleux », « Suspect ».",
+        "legende": "Sans la loupe, les trois pièces semblent identiques.",
+        "alt": "Trois disjoncteurs presque identiques sous des cloches de verre."
+      }
+    },
+    {
+      "id": 14, "chapitre": 4, "type": "inspection", "article": "8.1.1",
+      "question": "Réception d'un colis : repérez les trois indices qui doivent vous alerter.",
+      "zones": [
+        { "id": "lot", "nomNeutre": "Numéro de lot sur l'étiquette et sur le certificat", "correct": true, "retour": "Le lot de l'étiquette (LT-4471) diffère de celui du certificat (LT-4417)." },
+        { "id": "marque", "nomNeutre": "Nom du fabricant sur la pièce", "correct": true, "retour": "« Voltarys » devient « Voltaris » sur la pièce." },
+        { "id": "scelle", "nomNeutre": "Scellé du carton", "correct": true, "retour": "Le scellé a été ouvert puis recollé." },
+        { "id": "picto", "nomNeutre": "Pictogrammes de manutention", "correct": false, "retour": "Marquage normal : haut, fragile, à protéger de l'humidité." },
+        { "id": "code", "nomNeutre": "Code-barres", "correct": false, "retour": "Code lisible, sans anomalie visible." },
+        { "id": "quantite", "nomNeutre": "Quantité livrée", "correct": false, "retour": "12 pièces annoncées, 12 pièces reçues." }
+      ],
+      "explication": "Un lot incohérent, un nom mal orthographié et un scellé recollé sont des signaux d'alerte classiques. Aucun ne prouve une fraude à lui seul, mais chacun suffit à rendre l'article suspect.",
+      "terrain": "Comparez toujours trois éléments entre eux : la pièce, l'étiquette et le certificat.",
+      "aRetenir": "Pièce, étiquette, certificat : les trois doivent raconter la même histoire.",
+      "image": {
+        "question": "Un carton ouvert sur une table de réception : pièce marquée « Voltaris », bon de commande au nom de « Voltarys », étiquette avec lot LT-4471, code-barres et quantité 12, certificat avec lot LT-4417, scellé légèrement décollé, pictogrammes. Marque fictive. Tout doit être lisible sur mobile, avec un zoom si nécessaire.",
+        "explication": "Les trois indices sont entourés, les deux numéros de lot et les deux noms sont reliés par un trait, et les autres zones reçoivent une coche.",
+        "legende": "Les traits relient les informations qui se contredisent.",
+        "alt": "Un carton ouvert sur une table de réception avec une pièce, un bon de commande, une étiquette et un certificat."
+      }
+    },
+    {
+      "id": 15, "chapitre": 4, "type": "qcm", "article": "8.1.1",
+      "question": "Vous soupçonnez qu'une pièce est contrefaite. Quelle est la bonne réaction ?",
+      "options": [
+        { "texte": "La renvoyer aussitôt au fournisseur pour obtenir un échange rapide", "correct": false },
+        { "texte": "La monter si elle passe l'essai de fonctionnement, puis surveiller l'équipement", "correct": false },
+        { "texte": "La jeter immédiatement pour qu'elle ne puisse plus jamais être utilisée", "correct": false },
+        { "texte": "L'isoler, ouvrir une non-conformité et alerter, y compris le client concerné", "correct": true }
+      ],
+      "explication": "Un article CFS se traite comme une non-conformité et doit être signalé, y compris au client. On l'isole pour éviter tout usage involontaire. En bonne pratique, on le conserve comme preuve : le renvoyer ou le jeter ferait perdre des informations et pourrait le remettre en circulation.",
+      "terrain": "Zone de quarantaine fermée, étiquette rouge, photos, puis appel à la qualité. Dans cet ordre.",
+      "aRetenir": "Isoler, enregistrer, alerter.",
+      "image": {
+        "question": "Une personne tient une pièce douteuse. Devant elle, quatre chemins : camion, établi, poubelle, armoire fermée.",
+        "explication": "Trois chemins se ferment. La pièce entre dans l'armoire de quarantaine, le cadenas se ferme et une alerte part. Annotations : « Isoler », « Enregistrer », « Alerter ».",
+        "legende": "Un seul chemin protège l'installation et garde la preuve.",
+        "alt": "Une personne tient une pièce devant quatre chemins : camion, établi, poubelle et armoire fermée."
+      }
+    },
+    {
+      "id": 16, "chapitre": 4, "type": "qcm", "article": "8.4.3",
+      "question": "Votre fournisseur sous-traite une partie d'une activité IPSN. Que deviennent les exigences nucléaires ?",
+      "options": [
+        { "texte": "Elles sont transmises à chaque niveau de la chaîne, selon ce qui le concerne", "correct": true },
+        { "texte": "Elles s'arrêtent au premier niveau, seul lié à vous par un contrat signé", "correct": false },
+        { "texte": "Elles sont remplacées par les conditions générales de vente du sous-traitant", "correct": false },
+        { "texte": "Elles ne s'appliquent que si le sous-traitant est lui-même certifié ISO 19443", "correct": false }
+      ],
+      "explication": "Les informations utiles doivent descendre jusqu'aux niveaux inférieurs : compétences attendues, accès du client et des autorités, signalement des non-conformités et des modifications. L'absence de certificat ne dispense pas de démontrer la maîtrise.",
+      "terrain": "Avant de passer commande, vérifiez que les exigences nucléaires y figurent clairement et que le fournisseur doit les répercuter.",
+      "aRetenir": "Les exigences descendent toute la chaîne. Les alertes la remontent.",
+      "image": {
+        "question": "Une cascade de quatre bassins : client, nous, fournisseur, sous-traitant. Seul le premier est rempli.",
+        "explication": "L'eau verte coule de bassin en bassin. Une bulle d'alerte remonte ensuite du dernier au premier. Annotations : « Exigences », « Alertes ».",
+        "legende": "L'eau descend, l'alerte remonte : la chaîne marche dans les deux sens.",
+        "alt": "Quatre bassins en cascade, dont seul le premier est rempli."
+      }
+    },
+    {
+      "id": 17, "chapitre": 5, "type": "qcm", "article": "8.5.1",
+      "question": "Qui peut réaliser le contrôle d'acceptation d'une activité IPSN ?",
+      "options": [
+        { "texte": "L'opérateur qui a réalisé le travail, car c'est lui qui le connaît le mieux", "correct": false },
+        { "texte": "N'importe quel collègue disponible, pourvu qu'il signe le jour même", "correct": false },
+        { "texte": "Une personne compétente, différente de celle qui a réalisé le travail", "correct": true },
+        { "texte": "Le client uniquement, au moment où il reçoit l'équipement sur son site", "correct": false }
+      ],
+      "explication": "On voit mal ses propres erreurs. Le contrôle d'acceptation est donc confié à quelqu'un d'autre, et cette personne doit être compétente pour juger du résultat. L'autocontrôle reste utile, mais il ne suffit pas.",
+      "terrain": "Deux signatures différentes sur la fiche : celui qui a fait, celui qui a vérifié.",
+      "aRetenir": "Un autre regard, et un regard compétent.",
+      "image": {
+        "question": "Un opérateur termine un câblage. La fiche à côté de lui a deux cases de signature vides.",
+        "explication": "L'opérateur signe la première case. Une seconde personne arrive avec une loupe, vérifie et signe la deuxième. Annotations : « Réalisé par », « Vérifié par ».",
+        "legende": "Regardez les deux signatures : elles ne sont pas de la même main.",
+        "alt": "Un opérateur termine un câblage près d'une fiche comportant deux cases de signature vides."
+      }
+    },
+    {
+      "id": 18, "chapitre": 5, "type": "qcm", "article": "7.5",
+      "question": "Une procédure IPSN est traduite pour un site étranger. Quand peut-on l'utiliser ?",
+      "options": [
+        { "texte": "Dès que le traducteur certifie avoir relu son propre travail deux fois", "correct": false },
+        { "texte": "Après une relecture par une personne compétente et habilitée, autre que l'auteur", "correct": true },
+        { "texte": "Immédiatement, si la version d'origine a déjà été approuvée par le client", "correct": false },
+        { "texte": "Lorsqu'un outil automatique confirme que les deux textes ont la même longueur", "correct": false }
+      ],
+      "explication": "Une erreur de traduction peut inverser une consigne. La traduction doit donc être revue par une personne compétente et autorisée, différente de son auteur, comme pour tout document sensible.",
+      "terrain": "« Serrer » et « desserrer », « ouvert » et « fermé » : ce sont les mots à vérifier en premier.",
+      "aRetenir": "Une traduction est un nouveau document : elle se vérifie.",
+      "image": {
+        "question": "Deux procédures côte à côte, dans deux langues, chacune avec un schéma de vanne.",
+        "explication": "Une loupe parcourt les deux et s'arrête sur une vanne ouverte d'un côté, fermée de l'autre. L'erreur est corrigée, puis un tampon s'applique. Annotations : « Écart de sens », « Revue indépendante ».",
+        "legende": "Comparez les deux vannes : un seul mot mal traduit change la consigne.",
+        "alt": "Deux procédures en deux langues, chacune avec un schéma de vanne."
+      }
+    },
+    {
+      "id": 19, "chapitre": 5, "type": "qcm", "article": "9.2.2",
+      "question": "Que faut-il pour auditer en interne un système de management ISO 19443 ?",
+      "options": [
+        { "texte": "Une ancienneté d'au moins dix ans dans le service qui sera audité", "correct": false },
+        { "texte": "Un mandat de l'autorité de sûreté, renouvelé avant chaque audit", "correct": false },
+        { "texte": "Une simple expérience de l'ISO 9001, puisque les exigences sont identiques", "correct": false },
+        { "texte": "Des compétences d'auditeur définies et une qualification reconnue", "correct": true }
+      ],
+      "explication": "L'organisme définit les compétences attendues de ses auditeurs internes et les qualifie. Connaître les techniques d'audit ne suffit pas : il faut comprendre ce que la sûreté nucléaire ajoute.",
+      "terrain": "Un bon auditeur ne demande pas seulement « où est la procédure ? », mais aussi « que se passe-t-il si cette étape est manquée ? ».",
+      "aRetenir": "Un auditeur qualifié, qui comprend l'enjeu de sûreté.",
+      "image": {
+        "question": "Une personne avec une tablette devant une porte d'atelier équipée d'un lecteur de badge.",
+        "explication": "Son badge s'anime et affiche deux coches, la porte s'ouvre. Annotations : « Techniques d'audit », « Sûreté nucléaire ».",
+        "legende": "Il faut les deux coches pour que la porte s'ouvre.",
+        "alt": "Une personne avec une tablette devant la porte d'un atelier équipée d'un lecteur de badge."
+      }
+    },
+    {
+      "id": 20, "chapitre": 5, "type": "qcm", "article": "8.5.1 et 8.6",
+      "question": "Le camion attend. L'armoire est terminée et fonctionne, mais l'enregistrement d'un essai prévu est introuvable. Que faites-vous ?",
+      "options": [
+        { "texte": "Je bloque l'expédition jusqu'à ce que la preuve soit retrouvée ou l'essai refait", "correct": true },
+        { "texte": "Je fais partir le camion et j'envoie l'enregistrement au client dès que possible", "correct": false },
+        { "texte": "Je remplis la fiche de mémoire, puisque l'opérateur assure avoir réalisé l'essai", "correct": false },
+        { "texte": "Je fais partir le camion sans rien dire, car l'armoire fonctionne correctement", "correct": false }
+      ],
+      "explication": "Un produit n'est libéré que lorsque les activités prévues ont été réalisées de façon satisfaisante, preuves à l'appui. Remplir une fiche de mémoire serait une falsification. Si la situation dure, on informe le client.",
+      "terrain": "Prévenez la qualité et la logistique, isolez l'armoire et proposez une nouvelle date. Un retard s'explique, une preuve inventée non.",
+      "aRetenir": "Pas de preuve, pas d'expédition.",
+      "image": {
+        "question": "Un quai de chargement : camion moteur allumé, armoire emballée, dossier avec une page manquante.",
+        "explication": "La barrière du quai reste baissée. L'essai est refait, la page rejoint le dossier, le tampon « Libéré » s'applique et la barrière se lève. Annotations : « Preuve manquante », « Essai refait », « Libération ».",
+        "legende": "La barrière ne se lève que lorsque le dossier est complet.",
+        "alt": "Un quai de chargement avec un camion, une armoire emballée et un dossier."
+      }
+    }
+  ]
+}

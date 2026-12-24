@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 420" class="nuc" data-mood="idle" role="img" aria-label="Mascotte Nuc Team : un atome vert souriant">
+<style>
+.nuc{--g:#3DCD58;--g2:#22A844;--dk:#0B3B24;--ring:#B9C9C0;--w:#fff;--px:0px;--py:0px;--orb:5s;overflow:visible}
+.nuc *{transform-box:view-box}
+.nuc .ln{stroke:var(--dk);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.nuc .limb{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.nuc .all{transform-origin:170px 392px;animation:nuc-breathe 3.2s ease-in-out infinite}
+.nuc .shadow{transform-origin:170px 398px}
+.nuc .sign{transform-origin:170px 130px;animation:nuc-sign 3.2s ease-in-out infinite}
+.nuc .armR{transform-origin:246px 236px;transition:transform .35s cubic-bezier(.3,1.5,.5,1)}
+.nuc .armL{transform-origin:94px 236px;transition:transform .35s cubic-bezier(.3,1.5,.5,1)}
+.nuc .hand{transform-origin:272px 186px;animation:nuc-wave 1.1s ease-in-out infinite alternate}
+.nuc .lids{transform-origin:170px 190px;animation:nuc-blink 4.6s infinite}
+.nuc .pupils{transform:translate(var(--px),var(--py));transition:transform .15s ease-out}
+.nuc .brows{transform-origin:170px 158px;transition:transform .25s}
+.nuc .m{opacity:0;transition:opacity .12s}
+.nuc .m-smile{opacity:1}
+.nuc .el{offset-path:path("M132 0A132 36 0 0 1 -132 0A132 36 0 0 1 132 0");offset-rotate:0deg;animation:nuc-orbit var(--orb) linear infinite}
+.nuc .front .el{animation-name:nuc-orbit,nuc-front;animation-duration:var(--orb),var(--orb);animation-timing-function:linear,step-end;animation-iteration-count:infinite}
+.nuc .e2{animation-delay:calc(var(--orb)*-.38)!important}
+.nuc .e3{animation-delay:calc(var(--orb)*-.72)!important}
+.nuc .spark{opacity:0;transform-origin:170px 220px}
+@keyframes nuc-orbit{to{offset-distance:100%}}
+@keyframes nuc-front{0%{opacity:1}50%,100%{opacity:0}}
+@keyframes nuc-breathe{50%{transform:scale(1.012,.985)}}
+@keyframes nuc-sign{50%{transform:rotate(1.6deg)}}
+@keyframes nuc-wave{from{transform:rotate(-12deg)}to{transform:rotate(16deg)}}
+@keyframes nuc-blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.06)}}
+@keyframes nuc-jump{0%,100%{transform:translateY(0) scale(1.05,.93)}18%{transform:translateY(-6px) scale(.97,1.05)}50%{transform:translateY(-34px) scale(1)}85%{transform:translateY(-2px) scale(.99,1.02)}}
+@keyframes nuc-shadow{50%{transform:scaleX(.7)}}
+@keyframes nuc-no{0%,100%{transform:rotate(0)}25%{transform:rotate(-3deg)}75%{transform:rotate(3deg)}}
+@keyframes nuc-spark{0%{opacity:0;transform:scale(.7)}35%{opacity:1}100%{opacity:0;transform:scale(1.18)}}
+.nuc[data-mood=think]{--px:5px;--py:-7px;--orb:9s}
+.nuc[data-mood=think] .all{animation:none;transform:rotate(-3deg);transition:transform .4s}
+.nuc[data-mood=think] .armR{transform:rotate(112deg)}
+.nuc .q{opacity:0;transform-origin:292px 150px}
+.nuc[data-mood=think] .q{opacity:1;animation:nuc-wave 1.4s ease-in-out infinite alternate}
+.nuc[data-mood=think] .hand,.nuc[data-mood=wrong] .hand,.nuc[data-mood=point] .hand{animation:none}
+.nuc[data-mood=correct]{--orb:1.6s}
+.nuc[data-mood=correct] .all{animation:nuc-jump .62s ease-in-out 2}
+.nuc[data-mood=correct] .shadow{animation:nuc-shadow .62s ease-in-out 2}
+.nuc[data-mood=wrong]{--orb:11s;--py:5px}
+.nuc[data-mood=wrong] .all{animation:nuc-no .4s ease-in-out 2}
+.nuc[data-mood=wrong] .armR{transform:rotate(62deg)}
+.nuc[data-mood=wrong] .brows{transform:translateY(-3px)}
+.nuc[data-mood=celebrate]{--orb:1.1s}
+.nuc[data-mood=celebrate] .all{animation:nuc-jump .7s ease-in-out infinite}
+.nuc[data-mood=celebrate] .shadow{animation:nuc-shadow .7s ease-in-out infinite}
+.nuc[data-mood=celebrate] .armL{transform:translate(-20px,-14px) rotate(104deg)}
+.nuc[data-mood=celebrate] .spark{animation:nuc-spark 1.4s ease-out infinite}
+.nuc[data-mood=point] .armR{transform:rotate(52deg)}
+.nuc[data-mood=point]{--px:7px}
+.nuc:is([data-mood=correct],[data-mood=celebrate]) .m-open{opacity:1}
+.nuc:is([data-mood=think],[data-mood=wrong],[data-mood=correct],[data-mood=celebrate]) .m-smile{opacity:0}
+.nuc[data-mood=think] .m-hmm,.nuc[data-mood=wrong] .m-oops{opacity:1}
+.nuc[data-mood=wrong] .b-happy{opacity:0}.nuc:not([data-mood=wrong]) .b-sad{opacity:0}
+@media (prefers-reduced-motion:reduce){.nuc *{animation:none!important;transition:none!important}.nuc .front .e2,.nuc .front .e3{offset-distance:30%}.nuc .front .e1{offset-distance:12%}.nuc .back .el{opacity:0}}
+</style>
+<ellipse class="shadow" cx="170" cy="399" rx="82" ry="9" fill="#0B3B24" opacity=".16"/>
+<g class="spark" fill="#3DCD58"><path d="M30 120l5 13 13 5-13 5-5 13-5-13-13-5 13-5zM312 84l4 11 11 4-11 4-4 11-4-11-11-4 11-4zM322 292l4 10 10 4-10 4-4 10-4-10-10-4 10-4zM18 286l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/></g>
+<g class="all">
+<g class="sign"><path class="ln" d="M150 78v70M190 78v70"/><rect class="ln" x="72" y="14" width="196" height="66" rx="13" fill="#fff"/><text x="170" y="59" text-anchor="middle" font-family="Nunito,'Arial Rounded MT Bold',Arial,sans-serif" font-weight="900" font-size="34" textLength="166" lengthAdjust="spacingAndGlyphs" fill="#0B3B24">NUC TEAM</text></g>
+<g class="legs"><path class="limb" d="M142 298v58M198 298v58" stroke="#0B3B24" stroke-width="20"/><path class="limb" d="M142 298v58M198 298v58" stroke="#22A844" stroke-width="11"/>
+<g class="ln" fill="#fff"><path d="M126 350h32v18c0 0 1 24-4 26H96c-10 0-10-20 6-24 12-3 22-6 24-20z"/><path d="M214 350h-32v18c0 0-1 24 4 26h58c10 0 10-20-6-24-12-3-22-6-24-20z"/></g><path class="ln" d="M126 361h32M182 361h32" fill="none" stroke-width="4"/></g>
+<g class="armL"><path class="limb" d="M96 236C62 236 52 262 74 280" stroke="#0B3B24" stroke-width="20"/><path class="limb" d="M96 236C62 236 52 262 74 280" stroke="#22A844" stroke-width="11"/><path class="ln" fill="#fff" d="M62 272c8-10 24-8 30 2 7 10 2 24-10 27-14 4-29-3-30-14 0-7 4-12 10-15z"/><path class="ln" fill="none" stroke-width="4" d="M70 288l14-4"/></g>
+<g class="back"><g transform="translate(170 226) rotate(27)"><ellipse rx="132" ry="36" fill="none" stroke="#0B3B24" stroke-width="13"/><ellipse rx="132" ry="36" fill="none" stroke="#B9C9C0" stroke-width="6"/><circle class="el e1 ln" r="13" fill="#DDE8E1"/></g><g transform="translate(170 226) rotate(-27)"><ellipse rx="132" ry="36" fill="none" stroke="#0B3B24" stroke-width="13"/><ellipse rx="132" ry="36" fill="none" stroke="#B9C9C0" stroke-width="6"/><circle class="el e2 ln" r="13" fill="#DDE8E1"/><circle class="el e3 ln" r="13" fill="#DDE8E1"/></g></g>
+<circle class="ln" cx="170" cy="222" r="90" fill="#3DCD58"/><path d="M250 190a86 86 0 0 1-150 83 96 96 0 0 0 150-83z" fill="#22A844" opacity=".75"/><ellipse cx="112" cy="178" rx="9" ry="13" transform="rotate(35 112 178)" fill="#fff" opacity=".85"/><circle cx="100" cy="198" r="5" fill="#fff" opacity=".85"/>
+<g class="front" fill="none"><g transform="translate(170 226) rotate(27)"><path d="M132 0A132 36 0 0 1-132 0" stroke="#0B3B24" stroke-width="10"/><path d="M132 0A132 36 0 0 1-132 0" stroke="#DDE8E1" stroke-width="5"/><circle class="el e1 ln" r="13" fill="#fff"/></g><g transform="translate(170 226) rotate(-27)"><path d="M132 0A132 36 0 0 1-132 0" stroke="#0B3B24" stroke-width="10"/><path d="M132 0A132 36 0 0 1-132 0" stroke="#DDE8E1" stroke-width="5"/><circle class="el e2 ln" r="13" fill="#fff"/><circle class="el e3 ln" r="13" fill="#fff"/></g></g>
+<g class="face"><g class="lids"><ellipse class="ln" cx="144" cy="190" rx="23" ry="28" fill="#fff" stroke-width="4"/><ellipse class="ln" cx="196" cy="190" rx="23" ry="28" fill="#fff" stroke-width="4"/><g class="pupils"><circle cx="148" cy="194" r="12" fill="#0B3B24"/><circle cx="192" cy="194" r="12" fill="#0B3B24"/><circle cx="152" cy="189" r="4" fill="#fff"/><circle cx="196" cy="189" r="4" fill="#fff"/></g></g>
+<g class="brows ln" fill="none"><g class="b-happy"><path d="M126 154q14-10 28-3M186 151q14-7 28 3"/></g><g class="b-sad"><path d="M124 160q14-3 26-14M190 146q12 11 26 14"/></g></g>
+<path class="m m-smile ln" d="M146 229q24 21 48 0-2 25-24 25t-24-25z" fill="#0B3B24"/><g class="m m-open"><path class="ln" d="M140 226h60q-2 36-30 36t-30-36z" fill="#0B3B24"/><path d="M154 252q16-11 32 0-16 13-32 0z" fill="#8BE79C"/></g><path class="m m-hmm ln" d="M156 240q12-7 26 0" fill="none"/><path class="m m-oops ln" d="M150 246q20-18 40 0" fill="none"/></g>
+<g class="armR"><path class="limb" d="M246 236C274 236 280 214 272 190" stroke="#0B3B24" stroke-width="20"/><path class="limb" d="M246 236C274 236 280 214 272 190" stroke="#22A844" stroke-width="11"/><g class="hand"><path class="ln" fill="#fff" d="M256 184c-3-10-14-16-18-24-2-7 7-11 12-5l9 9-7-31c-2-9 10-12 13-3l8 27 1-32c0-9 13-9 13 0l1 32 9-26c3-8 14-5 12 4l-9 37c-3 16-8 22-20 23-13 1-21-2-24-11z"/></g></g>
+</g>
+<text class="q" x="292" y="166" text-anchor="middle" font-family="Nunito,Arial,sans-serif" font-weight="900" font-size="58" fill="#00752A">?</text>
+</svg>
