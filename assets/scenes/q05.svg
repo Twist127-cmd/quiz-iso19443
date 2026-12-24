@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="sc" viewBox="0 0 640 480">
+<rect width="640" height="480" fill="#E9F2EC"/><path d="M0 26H640M0 40H640" stroke="#D3E0D8" stroke-width="6"/>
+<path class="c" d="M-6 440H646V490H-6z" fill="#A5B8AE"/>
+<use href="#b-operateur" x="20" y="228" width="106" height="212"/>
+<rect class="c" x="166" y="166" width="456" height="274" rx="10" fill="#C3D1CA"/>
+<rect class="c" x="233" y="186" width="18" height="188" rx="9" fill="#0B3B24"/><text x="242" y="418" font-size="28" font-weight="900" text-anchor="middle" fill="#0B3B24">Coût</text>
+<rect class="c" x="385" y="186" width="18" height="188" rx="9" fill="#0B3B24"/><text x="394" y="418" font-size="28" font-weight="900" text-anchor="middle" fill="#0B3B24">Délai</text>
+<rect class="c" x="537" y="186" width="18" height="188" rx="9" fill="#0B3B24"/><text x="546" y="418" font-size="28" font-weight="900" text-anchor="middle" fill="#0B3B24">Sûreté</text>
+<path d="M106 336L150 330" fill="none" stroke="#0B3B24" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><path d="M106 336L150 330" fill="none" stroke="#00752A" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="va" style="--d:100ms;--vx:0px;--vy:52px;--vr:0deg"><rect class="c" x="210" y="262" width="64" height="32" rx="8" fill="#fff"/><path class="t" d="M226 278h32"/></g>
+<g class="va" style="--d:300ms;--vx:0px;--vy:-34px;--vr:0deg"><rect class="c" x="362" y="262" width="64" height="32" rx="8" fill="#fff"/><path class="t" d="M378 278h32"/></g>
+<g class="exp " style="--d:700ms"><rect x="541" y="212" width="10" height="158" fill="#3DCD58"/></g>
+<g class="va" style="--d:600ms;--vx:0px;--vy:-70px;--vr:0deg"><rect class="c" x="514" y="262" width="64" height="32" rx="8" fill="#fff"/><path class="t" d="M530 278h32"/></g>
+<g class="exp " style="--d:1300ms"><use href="#b-cadenas" x="523" y="246" width="46" height="59"/></g>
+<g class="note exp" style="--d:1600ms"><path d="M280 110L246 180M356 110L390 180"/><rect x="233" y="64" width="170" height="46" rx="10"/><text x="318" y="97">Ajustable</text></g>
+<g class="note exp" style="--d:2000ms"><path d="M546 110V184"/><rect x="443" y="34" width="186" height="76" rx="10"/><text x="536" y="67">Non</text><text x="536" y="97">négociable</text></g>
+</svg>

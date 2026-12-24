@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="sc" viewBox="0 0 640 480">
+<rect width="640" height="480" fill="#E9F2EC"/><path d="M0 26H640M0 40H640" stroke="#D3E0D8" stroke-width="6"/>
+<path class="c" d="M-6 440H646V490H-6z" fill="#A5B8AE"/>
+<rect x="50" y="150" width="340" height="140" rx="8" fill="none" stroke="#8FA39A" stroke-width="4" stroke-dasharray="4 14" stroke-linecap="round"/>
+<g class="exp tombe" style="--d:700ms"><g class="c"><path d="M144 176v-12h44v12" fill="#3DCD58"/><rect x="112" y="176" width="108" height="66" fill="#3DCD58"/></g></g>
+<g class="exp tombe" style="--d:900ms"><g class="c"><path d="M252 176v-12h44v12" fill="#3DCD58"/><rect x="220" y="176" width="108" height="66" fill="#3DCD58"/></g></g>
+<g class="exp tombe" style="--d:100ms"><g class="c"><path d="M84.5 242v-12h44v12" fill="#3DCD58"/><rect x="50" y="242" width="113" height="66" fill="#3DCD58"/></g></g>
+<g class="exp tombe" style="--d:300ms"><g class="c"><path d="M198 242v-12h44v12" fill="#3DCD58"/><rect x="163" y="242" width="114" height="66" fill="#3DCD58"/></g></g>
+<g class="exp tombe" style="--d:500ms"><g class="c"><path d="M311.5 242v-12h44v12" fill="#3DCD58"/><rect x="277" y="242" width="113" height="66" fill="#3DCD58"/></g></g>
+<g class="c"><path d="M113 308v-12h44v12" fill="#C3D1CA"/><rect x="50" y="308" width="170" height="66" fill="#C3D1CA"/></g>
+<g class="c"><path d="M283 308v-12h44v12" fill="#C3D1CA"/><rect x="220" y="308" width="170" height="66" fill="#C3D1CA"/></g>
+<g class="c"><path d="M84.5 374v-12h44v12" fill="#C3D1CA"/><rect x="50" y="374" width="113" height="66" fill="#C3D1CA"/></g>
+<g class="c"><path d="M198 374v-12h44v12" fill="#C3D1CA"/><rect x="163" y="374" width="114" height="66" fill="#C3D1CA"/></g>
+<g class="c"><path d="M311.5 374v-12h44v12" fill="#C3D1CA"/><rect x="277" y="374" width="113" height="66" fill="#C3D1CA"/></g>
+<g class="note exp" style="--d:1300ms"><path d="M390 234H430"/><rect x="423" y="196" width="202" height="76" rx="10"/><text x="524" y="229">Compléments</text><text x="524" y="259">nucléaires</text></g>
+<g class="note exp" style="--d:1700ms"><path d="M390 374H450"/><rect x="447" y="336" width="154" height="76" rx="10"/><text x="524" y="369">Socle</text><text x="524" y="399">ISO 9001</text></g>
+</svg>

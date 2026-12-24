@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="sc" viewBox="0 0 640 480">
+<rect width="640" height="480" fill="#E9F2EC"/><path d="M0 26H640M0 40H640" stroke="#D3E0D8" stroke-width="6"/>
+<path class="t" d="M260 146V210M106 270V210H310V270"/>
+<path class="trace" pathLength="1" style="--d:200ms" stroke="#3DCD58" stroke-width="10" d="M534 270V115H352"/>
+<path class="exp" style="--d:900ms" d="M372 97L350 115l22 18" fill="none" stroke="#3DCD58" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<rect class="c" x="174" y="84" width="172" height="62" rx="8" fill="#fff"/><text x="260" y="125" font-size="28" font-weight="900" text-anchor="middle" fill="#0B3B24">Direction</text>
+<rect class="c" x="17" y="270" width="178" height="62" rx="8" fill="#fff"/><text x="106" y="311" font-size="28" font-weight="900" text-anchor="middle" fill="#0B3B24">Production</text>
+<rect class="c" x="240" y="270" width="140" height="62" rx="8" fill="#fff"/><text x="310" y="311" font-size="28" font-weight="900" text-anchor="middle" fill="#0B3B24">Achats</text>
+<rect x="456" y="270" width="156" height="62" rx="8" fill="#fff" stroke="#0B3B24" stroke-width="4" stroke-dasharray="10 8"/><text x="534" y="311" font-size="28" font-weight="900" text-anchor="middle" fill="#0B3B24">Qualité</text>
+<g class="note exp" style="--d:1200ms"><path d="M470 76V112"/><rect x="411" y="30" width="218" height="46" rx="10"/><text x="520" y="63">Accès direct</text></g>
+<g class="note exp" style="--d:1600ms"><path d="M534 334V392"/><rect x="411" y="392" width="218" height="46" rx="10"/><text x="520" y="425">Indépendance</text></g>
+</svg>

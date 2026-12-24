@@ -37,7 +37,11 @@ export function repondre(session, id, valeur, ok) {
   session.reponses[id] = { valeur, ok };
   ecrire();
 }
-export function avancer(session) { session.index++; ecrire(); }
+export function avancer(session) {
+  session.index++;
+  if (session.index >= session.ids.length) session.fin = new Date().toISOString();
+  ecrire();
+}
 export const score = session => Object.values(session.reponses).filter(r => r.ok).length;
 export const etatDe = (session, id) => {
   const r = session?.reponses[id];

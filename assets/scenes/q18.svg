@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="sc" viewBox="0 0 640 480">
+<rect width="640" height="480" fill="#E9F2EC"/><path d="M0 26H640M0 40H640" stroke="#D3E0D8" stroke-width="6"/>
+<path class="c" d="M-6 440H646V490H-6z" fill="#A5B8AE"/>
+<path class="c" d="M26 24H306V382H26z" fill="#fff"/><rect class="c" x="42" y="40" width="58" height="42" rx="6" fill="#0B3B24"/><text x="71" y="71" font-size="26" font-weight="900" text-anchor="middle" fill="#fff">FR</text><path d="M118 52h160M118 72h110" stroke="#8FA39A" stroke-width="5" stroke-linecap="round"/><path d="M50 320h230M50 344h170" stroke="#8FA39A" stroke-width="5" stroke-linecap="round"/>
+<path class="c" d="M334 24H614V382H334z" fill="#fff"/><rect class="c" x="350" y="40" width="58" height="42" rx="6" fill="#0B3B24"/><text x="379" y="71" font-size="26" font-weight="900" text-anchor="middle" fill="#fff">EN</text><path d="M426 52h160M426 72h110" stroke="#8FA39A" stroke-width="5" stroke-linecap="round"/><path d="M358 320h230M358 344h170" stroke="#8FA39A" stroke-width="5" stroke-linecap="round"/>
+<text x="50" y="140" font-size="28" font-weight="900" text-anchor="start" fill="#0B3B24">Ouvrir la vanne</text>
+<text x="358" y="140" font-size="28" font-weight="900" text-anchor="start" fill="#0B3B24">Close</text>
+<text x="446" y="140" font-size="28" font-weight="900" text-anchor="start" fill="#0B3B24">the valve</text>
+<g class="c"><path d="M70 234h50v24h-50zM212 234h50v24h-50z" fill="#C3D1CA"/><path d="M120 216L212 276V216L120 276z" fill="#fff"/><path d="M166 246v-46" fill="none"/></g><rect class="c" x="122" y="192" width="88" height="15" rx="7" fill="#00752A"/>
+<g class="c"><path d="M378 234h50v24h-50zM520 234h50v24h-50z" fill="#C3D1CA"/><path d="M428 216L520 276V216L428 276z" fill="#fff"/><path d="M474 246v-46" fill="none"/></g><g transform="rotate(90 474 199.5)"><g class="va" style="--d:2000ms;--vx:0px;--vy:0px;--vr:-90deg"><rect class="c" x="430" y="192" width="88" height="15" rx="7" fill="#00752A"/></g></g>
+<path class="trace" pathLength="1" style="--d:1500ms" stroke="#B3261E" stroke-width="6" d="M354 131H438"/>
+<g class="exp " style="--d:1800ms"><text x="358" y="174" font-size="28" font-weight="900" text-anchor="start" fill="#00752A">Open</text></g>
+<g class="qst" style="--d:1700ms"><g class="exp" style="--d:100ms"><g class="va" style="--d:700ms;--vx:308px;--vy:0px;--vr:0deg"><use href="#b-loupe" x="50" y="96" width="96" height="96"/></g></g></g>
+<g class="exp " style="--d:2700ms"><g transform="rotate(-10 540 330)"><rect x="484" y="300" width="112" height="52" rx="8" fill="#fff" stroke="#00752A" stroke-width="6"/><text x="540" y="336" font-size="28" font-weight="900" text-anchor="middle" fill="#00752A">Revu</text></g></g>
+<g class="note exp" style="--d:1300ms"><path d="M330 402L350 152"/><rect x="180.5" y="396" width="139" height="76" rx="10"/><text x="250" y="429">Écart</text><text x="250" y="459">de sens</text></g>
+<g class="note exp" style="--d:3000ms"><path d="M540 396V360"/><rect x="391" y="396" width="218" height="76" rx="10"/><text x="500" y="429">Revue</text><text x="500" y="459">indépendante</text></g>
+</svg>

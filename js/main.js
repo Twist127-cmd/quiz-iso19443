@@ -1,7 +1,8 @@
 import { h } from './dom.js';
 import * as etat from './state.js';
 import * as mascotte from './mascotte.js';
-import { jouer } from './audio.js';
+import { jouer, silence } from './audio.js';
+import { jouerFinale } from './finale.js';
 import { creerArmoire } from './armoire.js';
 import { lancer } from './quiz.js';
 import { afficherResultat } from './resultats.js';
@@ -51,9 +52,15 @@ const commencer = () => jouerSession(etat.nouvelleSession('evaluation', ids));
 function jouerSession(session) {
   arreter();
   arreter = lancer(ecran, donnees, session, s => {
-    if (s.mode === 'evaluation') { if (etat.score(s) >= donnees.meta.seuil) jouer('montee'); resultat(s); }
+    if (s.mode === 'evaluation') terminer(s);
     else finAnnexe(s);
   });
+}
+
+function terminer(s) {
+  if (etat.score(s) < donnees.meta.seuil) { resultat(s); return; }
+  jouer('montee');
+  arreter = jouerFinale(ecran, donnees, s, () => { silence(); resultat(s); });
 }
 
 function finAnnexe(s) {
@@ -67,6 +74,7 @@ function finAnnexe(s) {
 }
 
 function resultat(session) {
+  arreter = () => document.body.classList.remove('nuit');
   afficherResultat(ecran, donnees, session, { revoir: rates => jouerSession(etat.nouvelleSession('revision', rates)), recommencer: commencer });
 }
 
@@ -92,7 +100,7 @@ if (logo.complete) montrerLogo();
 document.querySelector('#accueil').addEventListener('click', () => donnees && accueil());
 const son = document.querySelector('#son');
 const majSon = () => { son.textContent = etat.son.actif ? 'Son activé' : 'Son coupé'; son.setAttribute('aria-pressed', etat.son.actif); };
-son.addEventListener('click', () => { etat.son.basculer(); majSon(); });
+son.addEventListener('click', () => { if (!etat.son.basculer()) silence(); majSon(); });
 majSon();
 
 // Une animation n'impose jamais d'attente : un clic termine toutes celles qui ont une fin.

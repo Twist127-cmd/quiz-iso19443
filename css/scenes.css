@@ -15,3 +15,9 @@
   .sc .exp,.sc .trace{transition:opacity 150ms!important;transform:none}
   .sc .trace{stroke-dashoffset:0}
 }
+/* .va : élément qui se déplace en phase explication ; .qst : élément qui s'efface */
+.sc .va{transform-box:fill-box;transform-origin:center;transition:transform .9s var(--d,0ms) var(--courbe)}
+.sc[data-phase=explication] .va{transform:translate(var(--vx,0px),var(--vy,0px)) rotate(var(--vr,0deg))}
+.sc .qst{transition:opacity .4s var(--d,0ms)}
+.sc[data-phase=explication] .qst{opacity:0}
+@media(prefers-reduced-motion:reduce){.sc .va{transition:none}.sc .qst{transition:opacity 150ms}}

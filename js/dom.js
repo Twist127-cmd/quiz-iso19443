@@ -6,7 +6,7 @@ function creer(el, props, enfants) {
     if (k === 'on') for (const [e, f] of Object.entries(v)) el.addEventListener(e, f);
     else el.setAttribute(k, v === true ? '' : v);
   }
-  el.append(...enfants.flat().filter(x => x != null && x !== false)); // append() insère du texte, jamais du HTML
+  el.append(...enfants.flat(Infinity).filter(x => x != null && x !== false)); // append() insère du texte, jamais du HTML
   return el;
 }
 export const h = (tag, props, ...enfants) => creer(document.createElement(tag), props, enfants);

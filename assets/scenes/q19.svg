@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="sc" viewBox="0 0 640 480">
+<rect width="640" height="480" fill="#E9F2EC"/><path d="M0 26H640M0 40H640" stroke="#D3E0D8" stroke-width="6"/>
+<path class="c" d="M-6 440H646V490H-6z" fill="#A5B8AE"/>
+<rect class="c" x="448" y="132" width="172" height="308" fill="#4A5F57"/>
+<g class="exp " style="--d:1500ms"><path d="M456 140H612V438H456z" fill="#3DCD58" opacity=".55"/><g class="c"><path d="M478 438V330h112v108" fill="#C3D1CA"/><path d="M500 330v-40h68v40" fill="#fff"/></g></g>
+<g class="qst" style="--d:1500ms"><rect class="c" x="456" y="140" width="156" height="300" fill="#C3D1CA"/><rect class="c" x="484" y="168" width="100" height="70" rx="4" fill="#E9F2EC"/><path class="t" d="M478 290v34" stroke-width="8"/></g>
+<g class="exp " style="--d:1500ms"><path class="c" d="M612 140V440L574 462V126z" fill="#C3D1CA"/></g>
+<rect class="c" x="392" y="256" width="40" height="66" rx="6" fill="#0B3B24"/><circle cx="412" cy="276" r="8" fill="#fff"/><path d="M402 304h20" stroke="#fff" stroke-width="4"/>
+<g class="exp " style="--d:1300ms"><circle cx="412" cy="276" r="8" fill="#3DCD58"/></g>
+<use href="#b-operateur" x="240" y="234" width="103" height="206"/>
+<path d="M262 336L232 356" fill="none" stroke="#0B3B24" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><path d="M262 336L232 356" fill="none" stroke="#00752A" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="c"><rect x="188" y="322" width="52" height="70" rx="6" fill="#0B3B24"/><rect x="195" y="330" width="38" height="52" fill="#fff"/></g>
+<g class="exp tombe" style="--d:0ms"><path class="t" d="M100 20V44"/><rect class="c" x="26" y="44" width="150" height="176" rx="12" fill="#fff"/><circle class="c" cx="101" cy="84" r="22" fill="#C3D1CA"/><path d="M80 146h72M80 186h72" stroke="#8FA39A" stroke-width="6" stroke-linecap="round"/></g>
+<g class="exp " style="--d:500ms"><path d="M42 146l8.8 8.8 17.6-19.8" fill="none" stroke="#00752A" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="exp " style="--d:900ms"><path d="M42 186l8.8 8.8 17.6-19.8" fill="none" stroke="#00752A" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="note exp" style="--d:700ms"><path d="M176 140L230 100"/><rect x="219" y="24" width="186" height="76" rx="10"/><text x="312" y="57">Techniques</text><text x="312" y="87">d'audit</text></g>
+<g class="note exp" style="--d:1100ms"><path d="M176 184H236"/><rect x="227" y="130" width="170" height="76" rx="10"/><text x="312" y="163">Sûreté</text><text x="312" y="193">nucléaire</text></g>
+</svg>

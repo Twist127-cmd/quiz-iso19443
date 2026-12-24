@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="sc" viewBox="0 0 640 480">
+<rect width="640" height="480" fill="#E9F2EC"/><path d="M0 26H640M0 40H640" stroke="#D3E0D8" stroke-width="6"/>
+<g class="c"><path d="M312 128h16v292h-16z" fill="#8FA39A"/><path d="M240 440l20-24h120l20 24z" fill="#A5B8AE"/></g>
+<g class="va" style="--d:0ms;--vx:0px;--vy:0px;--vr:-10deg;transform-box:view-box;transform-origin:320px 130px"><path class="c" d="M146 122H494V138H146z" fill="#C3D1CA"/></g>
+<g class="va" style="--d:0ms;--vx:3px;--vy:30px;--vr:0deg"><path class="t" d="M150 130L90 262M150 130L210 262"/><path class="c" d="M78 262H222Q204 286 150 286T78 262z" fill="#C3D1CA"/><g class="c" transform="translate(122 200) scale(0.82)"><path d="M10 62v8M26 62v8M42 62v8M58 62v8" fill="none"/><rect width="68" height="62" rx="6" fill="#4A5F57"/><rect x="10" y="10" width="48" height="20" rx="3" fill="#E9F2EC"/><circle cx="18" cy="46" r="5" fill="#fff"/><circle cx="34" cy="46" r="5" fill="#fff"/><circle cx="50" cy="46" r="5" fill="#fff"/></g></g>
+<g class="va" style="--d:0ms;--vx:-3px;--vy:-30px;--vr:0deg"><path class="t" d="M490 130L420 262M490 130L560 262"/><use href="#b-armoire" x="445" y="126" width="90" height="135"/><path class="c" d="M408 262H572Q554 286 490 286T408 262z" fill="#C3D1CA"/></g>
+<circle class="c" cx="320" cy="130" r="13" fill="#fff"/>
+<path class="trace" pathLength="1" style="--d:700ms" stroke="#3DCD58" stroke-width="8" d="M152 318V340"/>
+<g class="exp " style="--d:900ms"><g class="c" transform="translate(152 366)"><path d="M-30 32H30M-18 32l6-14M18 32l-6-14M0-24H46V-10H18" fill="#C3D1CA"/><circle r="24" fill="#fff"/><path d="M0-14v28M-14 0h28" fill="none"/></g></g>
+<path class="trace" pathLength="1" style="--d:1100ms" stroke="#8FA39A" stroke-width="8" d="M487 258V326"/>
+<g class="exp " style="--d:1300ms"><g class="c"><path d="M462 398h50M487 398v-24l-18-22" fill="none"/><path d="M452 352l28-26 16 16-24 30z" fill="#C3D1CA"/></g></g>
+<g class="note exp" style="--d:1500ms"><rect x="67" y="403" width="170" height="76" rx="10"/><text x="152" y="436">Fonction</text><text x="152" y="466">de sûreté</text></g>
+<g class="note exp" style="--d:1800ms"><rect x="402" y="403" width="170" height="76" rx="10"/><text x="487" y="436">Éclairage</text><text x="487" y="466">de bureau</text></g>
+</svg>

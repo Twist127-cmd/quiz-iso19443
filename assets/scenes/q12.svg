@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="sc" viewBox="0 0 640 480">
+<rect width="640" height="480" fill="#E9F2EC"/><path d="M0 26H640M0 40H640" stroke="#D3E0D8" stroke-width="6"/>
+<path class="c" d="M-6 440H646V490H-6z" fill="#A5B8AE"/>
+<use href="#b-armoire" x="498" y="254" width="124" height="186"/>
+<g class="exp " style="--d:2600ms"><rect class="c" x="518" y="385" width="84" height="38" rx="19" fill="#3DCD58"/><text x="560" y="414" font-size="28" font-weight="900" text-anchor="middle" fill="#0B3B24">IPSN</text></g>
+<g class="c"><rect x="284" y="188" width="24" height="252" fill="#8FA39A"/><rect x="414" y="188" width="24" height="252" fill="#8FA39A"/></g>
+<g class="qst" style="--d:2000ms">
+<g class="va" style="--d:1900ms;--vx:0px;--vy:-80px;--vr:0deg"><g class="c"><rect x="308" y="236" width="106" height="204" fill="#C3D1CA"/><path d="M308 280H414M308 326H414M308 372H414" fill="none"/></g></g>
+</g>
+<rect class="c" x="270" y="150" width="182" height="86" rx="8" fill="#0B3B24"/>
+<circle class="c" cx="312" cy="193" r="17" fill="#fff"/><g class="exp " style="--d:500ms"><circle class="c" cx="312" cy="193" r="17" fill="#3DCD58"/><path d="M301 193l6.8 6.8 13.6-15.299999999999999" fill="none" stroke="#0B3B24" stroke-width="4.25" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle class="c" cx="361" cy="193" r="17" fill="#fff"/><g class="exp " style="--d:900ms"><circle class="c" cx="361" cy="193" r="17" fill="#3DCD58"/><path d="M350 193l6.8 6.8 13.6-15.299999999999999" fill="none" stroke="#0B3B24" stroke-width="4.25" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle class="c" cx="410" cy="193" r="17" fill="#fff"/><g class="exp " style="--d:1300ms"><circle class="c" cx="410" cy="193" r="17" fill="#3DCD58"/><path d="M399 193l6.8 6.8 13.6-15.299999999999999" fill="none" stroke="#0B3B24" stroke-width="4.25" stroke-linecap="round" stroke-linejoin="round"/></g>
+<use href="#b-caisse" x="14" y="340" width="130" height="102"/>
+<g class="va" style="--d:2300ms;--vx:369px;--vy:-54px;--vr:0deg"><use href="#b-disjoncteur" x="156" y="348" width="70" height="91"/></g>
+<g class="note exp" style="--d:600ms"><path d="M239 119H312V174"/><rect x="5.5" y="96" width="233" height="46" rx="10"/><text x="122" y="129">Déclenchement</text></g>
+<g class="note exp" style="--d:1000ms"><path d="M361 106V174"/><rect x="284" y="30" width="154" height="76" rx="10"/><text x="361" y="63">Temps de</text><text x="361" y="93">réponse</text></g>
+<g class="note exp" style="--d:1400ms"><path d="M449 119H410V174"/><rect x="447" y="96" width="186" height="46" rx="10"/><text x="540" y="129">Vibrations</text></g>
+</svg>

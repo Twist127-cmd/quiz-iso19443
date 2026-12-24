@@ -4,7 +4,7 @@ const NUIT = '#0B3B24', CLAIR = '#E9F2EC', VERT = '#3DCD58';
 const trait = { stroke: NUIT, 'stroke-width': 3, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' };
 
 /** Disjoncteur de 60 × 64. L'état se lit à la position de la manette et au voyant. */
-function disjoncteur(id, x, y, k = 1) {
+export function disjoncteur(id, x, y, k = 1) {
   return s('g', { class: 'dj', 'data-id': id, 'data-etat': 'ouvert', transform: `translate(${x} ${y}) scale(${k})` },
     s('rect', { class: 'cible', x: -4, y: -4, width: 68, height: 72, rx: 9, fill: 'none', stroke: '#fff', 'stroke-width': 4 }),
     s('rect', { width: 60, height: 64, rx: 6, fill: CLAIR, ...trait }),
@@ -16,7 +16,7 @@ function disjoncteur(id, x, y, k = 1) {
 }
 
 /** Centrale de 400 × 190. Un groupe de quatre lumières par chapitre. */
-function centrale(x, y, k) {
+export function centrale(x, y, k) {
   const lum = (ch, tag, a) => s(tag, { class: 'lum', 'data-ch': ch, ...a });
   const rang = f => [0, 1, 2, 3].flatMap(f);
   return s('g', { class: 'centrale', transform: `translate(${x} ${y}) scale(${k})` },
@@ -35,15 +35,15 @@ function centrale(x, y, k) {
     // Pompes
     rang(n => [s('circle', { cx: 237 + n * 23, cy: 172, r: 9, fill: '#fff', ...trait }), lum(3, 'circle', { cx: 237 + n * 23, cy: 172, r: 5.5, fill: VERT })]),
     // Ligne haute tension
-    s('path', { d: 'M344 184l16-126 16 126M348 150l24-20M372 150l-24-20M340 76h40M344 100h32', fill: 'none', ...trait }),
+    s('path', { d: 'M344 184l16-126 16 126M348 150l24-20M372 150l-24-20M340 76h40M344 100h32', fill: 'none', class: 'fil', ...trait }),
     rang(n => [
       s('path', { d: `M${[340, 380, 344, 376][n]} ${[76, 76, 100, 100][n]}Q${392 + n} ${98 + n * 7} 408 ${64 + n * 13}`, fill: 'none', stroke: '#8FA39A', 'stroke-width': 2 }),
       lum(5, 'path', { d: `M${[340, 380, 344, 376][n]} ${[76, 76, 100, 100][n]}Q${392 + n} ${98 + n * 7} 408 ${64 + n * 13}`, fill: 'none', stroke: VERT, 'stroke-width': 4, 'stroke-linecap': 'round' })]),
     // Éclairage du site
-    s('path', { d: 'M4 184h400', ...trait }),
+    s('path', { d: 'M4 184h400', class: 'fil', ...trait }),
     rang(n => {
       const px = [14, 142, 330, 392][n];
-      return [s('path', { d: `M${px} 184v-34`, ...trait }), s('circle', { cx: px, cy: 146, r: 6, fill: '#fff', ...trait }),
+      return [s('path', { d: `M${px} 184v-34`, class: 'fil', ...trait }), s('circle', { cx: px, cy: 146, r: 6, fill: '#fff', ...trait }),
         lum(1, 'circle', { cx: px, cy: 146, r: 6, fill: '#FFD84A', ...trait })];
     }));
 }
@@ -61,7 +61,7 @@ export function creerArmoire(format, questions, chapitre) {
     svg = s('svg', { viewBox: '0 0 560 640' },
       s('path', { d: 'M280 212V284', stroke: '#8FA39A', 'stroke-width': 8 }),
       centrale(60, 8, 1.1),
-      s('rect', { x: 40, y: 262, width: 480, height: 370, rx: 16, fill: NUIT }),
+      s('rect', { class: 'coffret', x: 40, y: 262, width: 480, height: 370, rx: 16, fill: NUIT }),
       s('path', { d: 'M64 284H496', stroke: '#8FA39A', 'stroke-width': 6, 'stroke-linecap': 'round' }),
       cinq.map(c => cellule(c, 56 + (c - 1) * 91, 302, 84, 314, de(c).map((id, n) => disjoncteur(id, 68 + (c - 1) * 91, 310 + n * 76)))));
     depart = (c, n) => `M${98 + (c - 1) * 91} ${310 + n * 76}V284H280V218`;

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="sc" viewBox="0 0 640 480">
+<rect width="640" height="480" fill="#E9F2EC"/><path d="M0 26H640M0 40H640" stroke="#D3E0D8" stroke-width="6"/>
+<path class="c" d="M-6 446H646V490H-6z" fill="#A5B8AE"/>
+<g class="c"><path d="M50 162L320 52 590 162z" fill="#C3D1CA"/><path d="M50 162H590V192H50z" fill="#fff"/><path d="M40 418H600V446H40z" fill="#fff"/><circle cx="320" cy="118" r="20" fill="#fff"/></g>
+<rect x="84" y="204" width="92" height="202" fill="none" stroke="#8FA39A" stroke-width="4" stroke-dasharray="4 14" stroke-linecap="round"/>
+<g class="exp monte" style="--d:200ms"><g class="c" fill="#3DCD58"><path d="M90 210h80v190h-80z"/><path d="M78 194h104v18h-104zM78 398h104v18h-104z"/><path d="M114 224v164M146 224v164" fill="none"/></g></g>
+<g class="note exp" style="--d:500ms"><rect x="45" y="264" width="170" height="76" rx="10"/><text x="130" y="297">Culture</text><text x="130" y="327">de sûreté</text></g>
+<rect x="274" y="204" width="92" height="202" fill="none" stroke="#8FA39A" stroke-width="4" stroke-dasharray="4 14" stroke-linecap="round"/>
+<g class="exp monte" style="--d:700ms"><g class="c" fill="#3DCD58"><path d="M280 210h80v190h-80z"/><path d="M268 194h104v18h-104zM268 398h104v18h-104z"/><path d="M304 224v164M336 224v164" fill="none"/></g></g>
+<g class="note exp" style="--d:1000ms"><rect x="243" y="264" width="154" height="76" rx="10"/><text x="320" y="297">Repérage</text><text x="320" y="327">IPSN</text></g>
+<rect x="464" y="204" width="92" height="202" fill="none" stroke="#8FA39A" stroke-width="4" stroke-dasharray="4 14" stroke-linecap="round"/>
+<g class="exp monte" style="--d:1200ms"><g class="c" fill="#3DCD58"><path d="M470 210h80v190h-80z"/><path d="M458 194h104v18h-104zM458 398h104v18h-104z"/><path d="M494 224v164M526 224v164" fill="none"/></g></g>
+<g class="note exp" style="--d:1500ms"><rect x="433" y="264" width="154" height="76" rx="10"/><text x="510" y="297">Approche</text><text x="510" y="327">graduée</text></g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="sc" viewBox="0 0 640 480">
+<rect width="640" height="480" fill="#E9F2EC"/><path d="M0 26H640M0 40H640" stroke="#D3E0D8" stroke-width="6"/>
+<path class="c" d="M-6 420H336V490H-6z" fill="#C3D1CA"/><path d="M336 440H646V490H336z" fill="#A5B8AE"/><path class="t" d="M336 440H646"/>
+<g class="c" transform="translate(410 325)"><rect width="124" height="92" rx="4" fill="#fff"/><path d="M124 30h36l26 30v32h-62z" fill="#C3D1CA"/><path d="M136 42h20l14 18h-34z" fill="#E9F2EC"/><path d="M0 92h186" fill="none"/><circle cx="34" cy="98" r="17" fill="#4A5F57"/><circle cx="148" cy="98" r="17" fill="#4A5F57"/><circle cx="34" cy="98" r="5" fill="#fff"/><circle cx="148" cy="98" r="5" fill="#fff"/></g>
+<g class="qst" style="--d:2600ms" fill="none" stroke="#8FA39A" stroke-width="5" stroke-linecap="round"><path d="M396 420q-14-12-26 0M392 400q-12-10-22-2"/></g>
+<use href="#b-armoire" x="220" y="280" width="94" height="141"/>
+<g fill="none" stroke="#8FA39A" stroke-width="5"><path d="M222 310L310 350M222 356L310 396M310 310L222 350M310 356L222 396"/></g>
+<path class="c" d="M24 236h60l12 16h92v164H24z" fill="#D9B88A"/><path class="c" d="M36 262h76v128H36z" fill="#fff"/><path d="M48 286h50M48 306h50M48 326h34" stroke="#8FA39A" stroke-width="5" stroke-linecap="round"/><rect x="120" y="266" width="60" height="120" fill="#F4E6CF" stroke="#0B3B24" stroke-width="4" stroke-dasharray="8 8"/>
+<g class="exp tombe" style="--d:1500ms"><path class="c" d="M120 266h60v120h-60z" fill="#fff"/><path d="M130 288h40M130 304h40" stroke="#8FA39A" stroke-width="5" stroke-linecap="round"/><path d="M136 350l9.6 9.6 19.2-21.599999999999998" fill="none" stroke="#00752A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="exp " style="--d:1000ms"><path d="M274 296l-22 38h20l-8 32 28-44h-20l10-26z" fill="#3DCD58" stroke="#0B3B24" stroke-width="4" stroke-linejoin="round"/></g>
+<g class="exp " style="--d:2100ms"><g transform="rotate(-8 106 400)"><rect x="44" y="374" width="124" height="52" rx="8" fill="#fff" stroke="#00752A" stroke-width="6"/><text x="106" y="410" font-size="28" font-weight="900" text-anchor="middle" fill="#00752A">Libéré</text></g></g>
+<path class="c" d="M348 330h24v110h-24z" fill="#4A5F57"/>
+<g class="va" style="--d:2600ms;--vx:0px;--vy:0px;--vr:-66deg;transform-box:view-box;transform-origin:360px 345px"><path class="c" d="M352 336H628V354H352z" fill="#fff"/><path d="M400 338h36v14h-36zM472 338h36v14h-36zM544 338h36v14h-36z" fill="#B3261E"/></g>
+<circle class="c" cx="360" cy="345" r="12" fill="#fff"/>
+<g class="note exp" style="--d:300ms"><path d="M150 136V264"/><rect x="15" y="60" width="170" height="76" rx="10"/><text x="100" y="93">Preuve</text><text x="100" y="123">manquante</text></g>
+<g class="note exp" style="--d:1200ms"><path d="M272 226V280"/><rect x="212.5" y="150" width="123" height="76" rx="10"/><text x="274" y="183">Essai</text><text x="274" y="213">refait</text></g>
+<g class="note exp" style="--d:3000ms"><path d="M500 86L462 130"/><rect x="443" y="40" width="186" height="46" rx="10"/><text x="536" y="73">Libération</text></g>
+</svg>

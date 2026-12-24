@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="sc" viewBox="0 0 640 480">
+<rect width="640" height="480" fill="#E9F2EC"/><path d="M0 26H640M0 40H640" stroke="#D3E0D8" stroke-width="6"/>
+<path d="M0 440H640V480H0z" fill="#A5B8AE"/><path class="t" d="M0 440H640"/>
+<g fill="none" stroke-linecap="round"><g stroke="#0B3B24" stroke-width="24"><path d="M250 290Q100 280 90 190"/><path d="M250 290Q236 240 238 190"/><path d="M250 290Q376 280 382 190"/><path d="M250 290Q500 300 548 200"/></g><g stroke="#fff" stroke-width="16"><path d="M250 290Q100 280 90 190"/><path d="M250 290Q236 240 238 190"/><path d="M250 290Q376 280 382 190"/><path d="M250 290Q500 300 548 200"/></g></g>
+<path class="trace" pathLength="1" style="--d:900ms" stroke="#3DCD58" stroke-width="16" d="M250 290Q500 300 548 200"/>
+<g transform="translate(22 88) scale(.76)"><g class="c" transform="translate(0 0)"><rect width="124" height="92" rx="4" fill="#fff"/><path d="M124 30h36l26 30v32h-62z" fill="#C3D1CA"/><path d="M136 42h20l14 18h-34z" fill="#E9F2EC"/><path d="M0 92h186" fill="none"/><circle cx="34" cy="98" r="17" fill="#4A5F57"/><circle cx="148" cy="98" r="17" fill="#4A5F57"/><circle cx="34" cy="98" r="5" fill="#fff"/><circle cx="148" cy="98" r="5" fill="#fff"/></g></g>
+<g class="c"><path d="M184 112h108v18H184z" fill="#D9B88A"/><path d="M196 130v52M280 130v52M196 158h84" fill="none"/><path d="M216 112V92h30v20" fill="#C3D1CA"/><path d="M231 92v-14h34" fill="none"/></g>
+<g class="c"><path d="M348 100h68l-8 84h-52z" fill="#C3D1CA"/><path d="M340 86h84v14h-84zM370 86v-10h24v10M370 116l3 52M394 116l-3 52" fill="none"/></g>
+<use href="#b-armoire" x="496" y="30" width="104" height="156"/>
+<g class="exp " style="--d:200ms"><path d="M74 198l32 32M106 198l-32 32" fill="none" stroke="#B3261E" stroke-width="9" stroke-linecap="round"/></g>
+<g class="exp " style="--d:400ms"><path d="M222 198l32 32M254 198l-32 32" fill="none" stroke="#B3261E" stroke-width="9" stroke-linecap="round"/></g>
+<g class="exp " style="--d:600ms"><path d="M364 198l32 32M396 198l-32 32" fill="none" stroke="#B3261E" stroke-width="9" stroke-linecap="round"/></g>
+<use href="#b-operateur" x="182" y="248" width="96" height="192"/>
+<path d="M258 340L296 322" fill="none" stroke="#0B3B24" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><path d="M258 340L296 322" fill="none" stroke="#00752A" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="va" style="--d:1000ms;--vx:234px;--vy:-228px;--vr:0deg"><use href="#b-disjoncteur" x="290" y="270" width="48" height="62"/></g>
+<g class="exp " style="--d:1700ms"><use href="#b-cadenas" x="525" y="106" width="46" height="59"/></g>
+<g class="note exp" style="--d:1900ms"><rect x="494.5" y="216" width="123" height="46" rx="10"/><text x="556" y="249">Isoler</text></g>
+<g class="note exp" style="--d:2300ms"><path d="M556 262V292"/><rect x="419" y="292" width="202" height="46" rx="10"/><text x="520" y="325">Enregistrer</text></g>
+<g class="note exp" style="--d:2700ms"><path d="M556 338V368"/><rect x="486.5" y="368" width="139" height="46" rx="10"/><text x="556" y="401">Alerter</text></g>
+<path class="trace" pathLength="1" style="--d:3000ms" stroke="#3DCD58" stroke-width="7" d="M470 376q-12 15 0 30"/>
+<path class="trace" pathLength="1" style="--d:3150ms" stroke="#3DCD58" stroke-width="7" d="M452 368q-16 23 0 46"/>
+</svg>

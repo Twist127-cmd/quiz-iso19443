@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="sc" viewBox="0 0 640 480">
+<rect width="640" height="480" fill="#E9F2EC"/><path d="M0 26H640M0 40H640" stroke="#D3E0D8" stroke-width="6"/>
+<path class="c" d="M-6 440H646V490H-6z" fill="#A5B8AE"/>
+<use href="#b-armoire" x="118" y="262" width="118" height="178"/>
+<path d="M150 330q30-26 30 10t36 10" fill="none" stroke="#00752A" stroke-width="6"/>
+<use href="#b-operateur" x="14" y="236" width="102" height="204"/>
+<path d="M96 334L150 332" fill="none" stroke="#0B3B24" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><path d="M96 334L150 332" fill="none" stroke="#00752A" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="c" d="M368 34H624V424H368z" fill="#fff"/><text x="496" y="76" font-size="26" font-weight="900" text-anchor="middle" fill="#0B3B24">Fiche de contrôle</text><path class="t" d="M388 90H604" stroke-width="3"/><g class="c" fill="#E9F2EC"><rect x="388" y="160" width="216" height="80" rx="6"/><rect x="388" y="312" width="216" height="80" rx="6"/></g>
+<path class="trace" pathLength="1" style="--d:400ms" stroke="#0B3B24" stroke-width="5" d="M408 214q20-54 28-20t22 6 18 8 24-22 20 20 52-10"/>
+<g class="exp " style="--d:1100ms"><use href="#b-operateur" x="262" y="236" width="102" height="204"/><path d="M282 334L262 352" fill="none" stroke="#0B3B24" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><path d="M282 334L262 352" fill="none" stroke="#00752A" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><use href="#b-loupe" x="194" y="284" width="70" height="70"/></g>
+<path class="trace" pathLength="1" style="--d:1900ms" stroke="#00752A" stroke-width="5" d="M410 366l22-34 12 40 24-36 10 30 60-20 M470 378h96"/>
+<g class="note exp" style="--d:700ms"><rect x="395" y="102" width="202" height="46" rx="10"/><text x="496" y="135">Réalisé par</text></g>
+<g class="note exp" style="--d:2200ms"><rect x="395" y="254" width="202" height="46" rx="10"/><text x="496" y="287">Vérifié par</text></g>
+</svg>

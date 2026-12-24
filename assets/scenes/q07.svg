@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="sc" viewBox="0 0 640 480">
+<rect width="640" height="480" fill="#E9F2EC"/><path d="M0 26H640M0 40H640" stroke="#D3E0D8" stroke-width="6"/>
+<path class="c" d="M-6 440H646V490H-6z" fill="#A5B8AE"/>
+<g class="c" fill="#fff"><path d="M286 60h270a62 62 0 0 1 0 150H290a75 75 0 0 1-4-150z"/><circle cx="176" cy="206" r="13"/><circle cx="142" cy="230" r="8"/></g>
+<use href="#b-armoire" x="208" y="262" width="120" height="180"/>
+<g class="c"><rect x="226" y="326" width="84" height="26" rx="4" fill="#4A5F57"/><circle cx="240" cy="339" r="7" fill="#fff"/><circle cx="268" cy="339" r="7" fill="#fff"/><circle cx="296" cy="339" r="7" fill="#fff"/></g>
+<use href="#b-operateur" x="50" y="236" width="102" height="204"/>
+<path d="M132 330L180 352 214 342" fill="none" stroke="#0B3B24" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><path d="M132 330L180 352 214 342" fill="none" stroke="#00752A" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="t" d="M216 341h16" stroke-width="7"/>
+<path class="trace" pathLength="1" style="--d:200ms" stroke="#3DCD58" stroke-width="8" d="M240 339V240Q240 134 300 134"/>
+<g class="exp " style="--d:700ms"><g class="c" transform="translate(332 136)"><path d="M-30 32H30M-18 32l6-14M18 32l-6-14M0-24H46V-10H18" fill="#C3D1CA"/><circle r="24" fill="#fff"/><path d="M0-14v28M-14 0h28" fill="none"/></g></g>
+<path class="trace" pathLength="1" style="--d:900ms" stroke="#3DCD58" stroke-width="8" d="M378 126H416"/>
+<g class="exp " style="--d:1200ms"><use href="#b-centrale" x="416" y="80" width="186" height="100"/></g>
+<path class="trace" pathLength="1" style="--d:1200ms" stroke="#3DCD58" stroke-width="8" d="M424 179H600"/>
+<g class="note exp" style="--d:1500ms"><path d="M383 339H250"/><rect x="385" y="316" width="170" height="46" rx="10"/><text x="470" y="349">Mon geste</text></g>
+<g class="note exp" style="--d:1900ms"><path d="M520 232V184"/><rect x="435" y="232" width="170" height="46" rx="10"/><text x="520" y="265">Son effet</text></g>
+</svg>

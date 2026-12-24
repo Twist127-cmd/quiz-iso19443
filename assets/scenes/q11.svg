@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="sc" viewBox="0 0 640 480">
+<rect width="640" height="480" fill="#E9F2EC"/><path d="M0 26H640M0 40H640" stroke="#D3E0D8" stroke-width="6"/>
+<rect class="c" x="34" y="44" width="332" height="336" rx="16" fill="#C3D1CA"/><circle class="c" cx="200" cy="206" r="112" fill="#fff"/>
+<path class="t" d="M133.5,272.5L122.2,283.8"/><text x="103.8" y="311.2" font-size="26" font-weight="900" text-anchor="middle" fill="#0B3B24">1</text>
+<path class="t" d="M109.2,230.3L93.7,234.5"/><text x="68.6" y="250.2" font-size="26" font-weight="900" text-anchor="middle" fill="#0B3B24">2</text>
+<path class="t" d="M109.2,181.7L93.7,177.5"/><text x="68.6" y="179.8" font-size="26" font-weight="900" text-anchor="middle" fill="#0B3B24">3</text>
+<path class="t" d="M133.5,139.5L122.2,128.2"/><text x="103.8" y="118.8" font-size="26" font-weight="900" text-anchor="middle" fill="#0B3B24">4</text>
+<path class="t" d="M175.7,115.2L171.5,99.7"/><text x="164.8" y="83.6" font-size="26" font-weight="900" text-anchor="middle" fill="#0B3B24">5</text>
+<path class="t" d="M224.3,115.2L228.5,99.7"/><text x="235.2" y="83.6" font-size="26" font-weight="900" text-anchor="middle" fill="#0B3B24">6</text>
+<path class="t" d="M266.5,139.5L277.8,128.2"/><text x="296.2" y="118.8" font-size="26" font-weight="900" text-anchor="middle" fill="#0B3B24">7</text>
+<path class="t" d="M290.8,181.7L306.3,177.5"/><text x="331.4" y="179.8" font-size="26" font-weight="900" text-anchor="middle" fill="#0B3B24">8</text>
+<path class="t" d="M290.8,230.3L306.3,234.5"/><text x="331.4" y="250.2" font-size="26" font-weight="900" text-anchor="middle" fill="#0B3B24">9</text>
+<path class="t" d="M266.5,272.5L277.8,283.8"/><text x="296.2" y="311.2" font-size="26" font-weight="900" text-anchor="middle" fill="#0B3B24">10</text>
+<g class="exp " style="--d:900ms"><path d="M140.6,265.4A84 84 0 0 1 116.1,208.9" fill="none" stroke="#8FA39A" stroke-width="20"/></g>
+<g class="c"><path d="M424 60H616V372H424z" fill="#fff"/></g><text x="520" y="102" font-size="28" font-weight="900" text-anchor="middle" fill="#0B3B24">Exigences</text><path class="t" d="M440 118H600" stroke-width="3"/><text x="440" y="164" font-size="25" font-weight="900" text-anchor="start" fill="#0B3B24">client</text><text x="438" y="204" font-size="22" font-weight="900" text-anchor="start" fill="#0B3B24">réglementaires</text><path d="M440 244H598M440 276H598M440 308H560" stroke="#8FA39A" stroke-width="5" stroke-linecap="round"/>
+<g transform="rotate(60 200 206)"><g class="va" style="--d:200ms;--vx:0px;--vy:0px;--vr:-134deg;transform-box:view-box;transform-origin:200px 206px"><path d="M200 206V128" stroke="#0B3B24" stroke-width="26" stroke-linecap="round"/><path d="M200 206V128" stroke="#00752A" stroke-width="16" stroke-linecap="round"/><path class="c" d="M180 110q-4-26 14-26h22q14 0 12 20l-4 22q-4 14-20 14t-20-12z" fill="#E3B48F"/><path class="t" d="M196 88v18M208 86v18" stroke-width="3"/></g></g>
+<g class="exp " style="--d:900ms"><g transform="rotate(-92 200 206)"><rect class="c" x="188" y="82" width="22" height="50" rx="4" fill="#B3261E"/></g></g>
+<path class="trace" pathLength="1" style="--d:1500ms" stroke="#3DCD58" stroke-width="8" d="M440 213H600"/>
+<path class="trace" pathLength="1" style="--d:1500ms" stroke="#3DCD58" stroke-width="8" d="M440 173H514"/>
+<g class="note exp" style="--d:1700ms"><path d="M262 414V318"/><rect x="185" y="414" width="154" height="46" rx="10"/><text x="262" y="447">Réglable</text></g>
+<g class="note exp" style="--d:2100ms"><path d="M92 414V226"/><rect x="42.5" y="414" width="107" height="46" rx="10"/><text x="96" y="447">Butée</text></g>
+</svg>

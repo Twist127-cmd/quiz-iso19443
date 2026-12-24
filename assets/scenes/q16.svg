@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="sc" viewBox="0 0 640 480">
+<rect width="640" height="480" fill="#E9F2EC"/><path d="M0 26H640M0 40H640" stroke="#D3E0D8" stroke-width="6"/>
+<path class="c" d="M32 166h108V452H32z" fill="#C3D1CA"/>
+<path class="c" d="M184 246h108V452H184z" fill="#B4C5BC"/>
+<path class="c" d="M336 326h108V452H336z" fill="#A5B8AE"/>
+<path class="c" d="M488 406h108V452H488z" fill="#8FA39A"/>
+<path class="c" d="M-6 452H646V490H-6z" fill="#A5B8AE"/>
+<g><path d="M22 120h128v46h-128z" fill="#3DCD58"/></g>
+<path class="trace" pathLength="1" style="--d:200ms" stroke="#3DCD58" stroke-width="13" d="M148 126H178Q188 128 188 144V234"/>
+<g class="exp " style="--d:500ms"><path d="M174 200h128v46h-128z" fill="#3DCD58"/></g>
+<path class="trace" pathLength="1" style="--d:800ms" stroke="#3DCD58" stroke-width="13" d="M300 206H330Q340 208 340 224V314"/>
+<g class="exp " style="--d:1100ms"><path d="M326 280h128v46h-128z" fill="#3DCD58"/></g>
+<path class="trace" pathLength="1" style="--d:1400ms" stroke="#3DCD58" stroke-width="13" d="M452 286H482Q492 288 492 304V394"/>
+<g class="exp " style="--d:1700ms"><path d="M478 360h128v46h-128z" fill="#3DCD58"/></g>
+<path class="t" d="M22 104v62h128v-62" stroke-width="5"/>
+<path class="t" d="M174 184v62h128v-62" stroke-width="5"/>
+<path class="t" d="M326 264v62h128v-62" stroke-width="5"/>
+<path class="t" d="M478 344v62h128v-62" stroke-width="5"/>
+<text x="22" y="92" font-size="28" font-weight="900" text-anchor="start" fill="#0B3B24">Client</text>
+<text x="216" y="172" font-size="28" font-weight="900" text-anchor="start" fill="#0B3B24">Nous</text>
+<text x="368" y="252" font-size="28" font-weight="900" text-anchor="start" fill="#0B3B24">Fournisseur</text>
+<rect x="420" y="418" width="212" height="46" rx="10" fill="#fff" stroke="#0B3B24" stroke-width="4"/>
+<text x="526" y="451" font-size="28" font-weight="900" text-anchor="middle" fill="#0B3B24">Sous-traitant</text>
+<path class="trace" pathLength="1" style="--d:2300ms" stroke="#0B3B24" stroke-width="7" d="M476 396L92 196"/>
+<g class="exp " style="--d:2900ms"><path d="M96 222l-10-28 30-2" fill="none" stroke="#0B3B24" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="exp " style="--d:2300ms"><circle class="c" cx="476" cy="394" r="19" fill="#fff"/><text x="476" y="404" font-size="28" font-weight="900" text-anchor="middle" fill="#B3261E">!</text></g>
+<g class="note exp" style="--d:2000ms"><path d="M344 110L342 200"/><rect x="319" y="64" width="170" height="46" rx="10"/><text x="404" y="97">Exigences</text></g>
+<g class="note exp" style="--d:3000ms"><path d="M176 378L228 270"/><rect x="50.5" y="378" width="139" height="46" rx="10"/><text x="120" y="411">Alertes</text></g>
+</svg>

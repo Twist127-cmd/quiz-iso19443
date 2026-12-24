@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="sc" viewBox="0 0 640 480">
+<rect width="640" height="480" fill="#E9F2EC"/><path d="M0 26H640M0 40H640" stroke="#D3E0D8" stroke-width="6"/>
+<path class="c" d="M-6 440H646V490H-6z" fill="#A5B8AE"/>
+<g class="c" fill="#C3D1CA"><path d="M10 440V286l44-28v28l44-28v28l44-28v182z"/><path d="M30 306h34v24H30zM84 306h34v24H84z" fill="#E9F2EC"/><path d="M52 360h52v80H52z" fill="#8FA39A"/></g>
+<use href="#b-operateur" x="150" y="240" width="100" height="200"/>
+<path d="M170 334L160 366" fill="none" stroke="#0B3B24" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><path d="M170 334L160 366" fill="none" stroke="#00752A" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<use href="#b-document" x="136" y="352" width="46" height="58"/>
+<path class="c" d="M298 330h20v110h-20z" fill="#8FA39A"/><rect class="c" x="280" y="266" width="56" height="76" rx="6" fill="#fff"/><g class="t"><path d="M292 318h32"/></g>
+<g class="qst"><path d="M292 292q16-16 32 0" fill="none" stroke="#0B3B24" stroke-width="11" stroke-linecap="round"/><path d="M230 334L246 350" fill="none" stroke="#0B3B24" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><path d="M230 334L246 350" fill="none" stroke="#00752A" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="exp " style="--d:200ms"><path d="M230 334L262 318 232 296" fill="none" stroke="#0B3B24" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><path d="M230 334L262 318 232 296" fill="none" stroke="#00752A" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M226 276q18 10 6 32" fill="none" stroke="#0B3B24" stroke-width="11" stroke-linecap="round"/></g>
+<g class="va" style="--d:0ms;--vx:20px;--vy:0px;--vr:0deg"><g class="c" transform="translate(410 325)"><rect width="124" height="92" rx="4" fill="#fff"/><path d="M124 30h36l26 30v32h-62z" fill="#C3D1CA"/><path d="M136 42h20l14 18h-34z" fill="#E9F2EC"/><path d="M0 92h186" fill="none"/><circle cx="34" cy="98" r="17" fill="#4A5F57"/><circle cx="148" cy="98" r="17" fill="#4A5F57"/><circle cx="34" cy="98" r="5" fill="#fff"/><circle cx="148" cy="98" r="5" fill="#fff"/><g class="exp " style="--d:1300ms"><rect x="-8" y="66" width="12" height="18" rx="3" fill="#B3261E"/></g><g class="qst"><path d="M-14 40h-22M-14 62h-32" fill="none"/></g></g></g>
+<path class="trace" pathLength="1" style="--d:400ms" stroke="#3DCD58" stroke-width="8" d="M346 284q14 20 0 40"/>
+<path class="trace" pathLength="1" style="--d:580ms" stroke="#3DCD58" stroke-width="8" d="M366 272q19 32 0 64"/>
+<path class="trace" pathLength="1" style="--d:760ms" stroke="#3DCD58" stroke-width="8" d="M386 260q24 44 0 88"/>
+<path class="trace" pathLength="1" style="--d:900ms" stroke="#3DCD58" stroke-width="8" d="M330 256Q420 170 500 312"/>
+<g class="note exp" style="--d:1300ms"><path d="M360 166L386 214"/><rect x="268.5" y="120" width="123" height="46" rx="10"/><text x="330" y="153">Alerte</text></g>
+<g class="note exp" style="--d:1800ms"><path d="M530 138V320"/><rect x="409" y="62" width="218" height="76" rx="10"/><text x="518" y="95">Retour</text><text x="518" y="125">d'expérience</text></g>
+</svg>
